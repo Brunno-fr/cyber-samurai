@@ -6,16 +6,17 @@
   const iconLayout=[{"key":"c","x":225.0,"y":311.5,"rx":39.0,"ry":42.5},{"key":"python","x":373.0,"y":366.5,"rx":45.0,"ry":42.5},{"key":"linux","x":632.0,"y":342.0,"rx":44.0,"ry":48.0},{"key":"java","x":574.5,"y":452.5,"rx":46.5,"ry":37.5},{"key":"php","x":627.5,"y":531.5,"rx":58.5,"ry":39.5},{"key":"sql","x":162.5,"y":454.0,"rx":36.5,"ry":40.0},{"key":"sqlite","x":148.5,"y":576.5,"rx":41.5,"ry":39.5},{"key":"flask","x":218.5,"y":692.5,"rx":35.5,"ry":43.5},{"key":"github","x":1000.0,"y":422.0,"rx":41.0,"ry":41.0},{"key":"ai","x":965.0,"y":515.5,"rx":59.0,"ry":45.5},{"key":"javascript","x":1322.5,"y":265.0,"rx":40.5,"ry":39.0},{"key":"html","x":1333.0,"y":380.5,"rx":38.0,"ry":38.5},{"key":"css","x":1346.0,"y":500.5,"rx":37.0,"ry":36.5},{"key":"android","x":1198.5,"y":711.5,"rx":45.5,"ry":46.5},{"key":"security","x":1129.0,"y":310.0,"rx":32.0,"ry":36.0}];
   const iconNodes=iconLayout.map(({key})=>art.querySelector('[data-tech="'+key+'"]'));
   const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+  const mobile=matchMedia('(max-width: 760px) and (pointer: coarse)');
   const fine=matchMedia('(hover: hover) and (pointer: fine)');
   const ctx=canvas.getContext('2d');
   if(!ctx)return;
   const mask=new Image();
-  let data=null, raf=0, visible=true, last=0, x=0,y=0,tx=0,ty=0, elapsed=0;
+  let data=null, raf=0, visible=!('IntersectionObserver' in window), maskRequested=false, last=0, x=0,y=0,tx=0,ty=0, elapsed=0;
   const clamp=(v,min,max)=>Math.max(min,Math.min(max,v));
   const smooth=v=>{v=clamp(v,0,1);return v*v*(3-2*v)};
   const resetTargets=()=>{for(const el of [...iconNodes,dragon]){el.style.removeProperty('--fx');el.style.removeProperty('--fy');}};
   function setup(){
-    if(data||!image.naturalWidth||!mask.naturalWidth||reduce.matches)return;
+    if(!visible||document.hidden||data||!image.naturalWidth||!mask.naturalWidth||reduce.matches)return;
     const w=image.naturalWidth,h=image.naturalHeight;
     const off=document.createElement('canvas');off.width=w;off.height=h;
     const work=off.getContext('2d',{willReadFrequently:true});
@@ -88,11 +89,9 @@
         const dx=g===16?waveX[py]:offsetX[g],dy=g===16?waveY[py]:offsetY[g];
         const sx=clamp(px-dx*v,0,w-1.001),sy=clamp(py-dy*v,0,h-1.001);
         const ix=sx|0,iy=sy|0,fx=sx-ix,fy=sy-iy,j=(iy*w+ix)*4,k=j+w*4,z=((py-t)*pw+px-l)*4;
-        for(let c=0;c<3;c++){
-          const u=source[j+c]+(source[j+4+c]-source[j+c])*fx;
-          const d=source[k+c]+(source[k+4+c]-source[k+c])*fx;
-          a[z+c]=u+(d-u)*fy;
-        }
+        {const p=j+0,q=k+0;const u=source[p]+(source[p+4]-source[p])*fx;const d=source[q]+(source[q+4]-source[q])*fx;a[z+0]=u+(d-u)*fy;}
+        {const p=j+1,q=k+1;const u=source[p]+(source[p+4]-source[p])*fx;const d=source[q]+(source[q+4]-source[q])*fx;a[z+1]=u+(d-u)*fy;}
+        {const p=j+2,q=k+2;const u=source[p]+(source[p+4]-source[p])*fx;const d=source[q]+(source[q+4]-source[q])*fx;a[z+2]=u+(d-u)*fy;}
         a[z+3]=Math.round(255*clamp(v*3,0,1));
       }
       ctx.putImageData(patch,l,t);
@@ -101,7 +100,7 @@
   }
   function frame(now){
     raf=0;if(!data||!visible||document.hidden||reduce.matches)return;
-    if(!last||now-last>=30){
+    if(!last||now-last>=(mobile.matches?48:30)){
       const dt=last?Math.min(now-last,66):32;last=now;elapsed+=dt;
       const inertia=1-Math.exp(-dt/210);
       x+=(tx-x)*inertia;y+=(ty-y)*inertia;
@@ -117,7 +116,7 @@
       pause();canvas.classList.remove('ready');resetTargets();
       x=y=tx=ty=0;
     }else if(document.hidden||!visible){pause();}
-    else {setup();start();}
+    else {if(!maskRequested){maskRequested=true;mask.src='assets/dragon-field.png';}setup();start();}
   }
   art.addEventListener('pointermove',e=>{
     if(!fine.matches||e.pointerType==='touch'||reduce.matches)return;
@@ -126,9 +125,9 @@
   },{passive:true});
   art.addEventListener('pointerleave',()=>{tx=ty=0});
   fine.addEventListener('change',()=>{tx=ty=0});
-  new IntersectionObserver(([e])=>{visible=e.isIntersecting;sync()}).observe(hero);
+  if('IntersectionObserver' in window)new IntersectionObserver(([e])=>{visible=e.isIntersecting;sync()}).observe(image);
   document.addEventListener('visibilitychange',sync);
   reduce.addEventListener('change',sync);
   image.addEventListener('load',setup);mask.addEventListener('load',setup);
-  mask.src='assets/dragon-field.png';setup();
+  sync();
 })();

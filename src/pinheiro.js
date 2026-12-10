@@ -38,7 +38,14 @@
  const artwork=views.map(v=>v.querySelector('.walk-shot'));
  const origins=[[.51,.52],[.57,.52],[.28,.64],[.5,.5]];
  let size=null;
- let frame=0,active=-1,visible=true,camera=null,last=0,lastRoute=-1;
+ const shotLoaded=img=>!img.dataset.delayedSrc&&img.complete&&img.naturalWidth>1;
+ const prepare=goal=>{
+   const current=Math.min(3,Math.floor(goal));
+   window.cyberSamuraiLoadShot?.(current);
+   if(goal-current>.30&&current<3)window.cyberSamuraiLoadShot?.(current+1);
+ };
+ artwork.forEach(img=>img.addEventListener('load',()=>{if(shotLoaded(img))schedule();}));
+ let frame=0,active=-1,visible=!('IntersectionObserver' in window),camera=null,last=0,lastRoute=-1;
  const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
  const mix=(a,b,t)=>a+(b-a)*t;
  const ease=(a,b,v)=>{const x=clamp((v-a)/(b-a));return x*x*(3-2*x);};
@@ -80,17 +87,19 @@
  function render(now){
    frame=0;if(!visible)return;
    const goal=measure();
+   prepare(goal);
    if(motion.matches){const i=Math.min(3,Math.round(goal));mapTrack(points[i],i);return;}
    const delta=Math.min(45,now-(last||now-16));last=now;
    if(camera===null||Math.abs(camera-goal)>1.65)camera=goal;
    else{camera=mix(camera,goal,1-Math.exp(-delta/80));if(Math.abs(camera-goal)<.0025)camera=goal;}
    const i=Math.min(3,Math.floor(camera)),t=camera-i;
-   const arrive=ease(.55,.83,t);
+   const arrive=shotLoaded(artwork[i+1]||artwork[i]) ? ease(.55,.83,t) : 0;
    const {w,h,dpr}=size??(size={w:stage.clientWidth,h:stage.clientHeight,dpr:Math.min(3,devicePixelRatio||1)});
    const px=n=>Math.round(n*dpr)/dpr+'px';
    const mapI=Math.min(3,Math.floor(goal)+(goal%1>=arriveAt?1:0));
    // A câmera mantém sua suavização, mas o mapa espelha a rolagem atual sem atraso.
    mapTrack(routePhase(goal),mapI);
+   if(!shotLoaded(artwork[i])) {if(camera!==goal)schedule();return;}
    for(let j=0;j<views.length;j++){
     const view=views[j],back=j===i,coming=j===i+1&&arrive>0;
     if(!back&&!coming){

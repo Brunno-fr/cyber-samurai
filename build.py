@@ -1,11 +1,11 @@
 from pathlib import Path
-import base64, zipfile
+import base64, re, zipfile
 root=Path(__file__).resolve().parent; src=root/'src'; out=root/'output'
 out.mkdir(exist_ok=True)
-p=src/'index.html'; s=p.read_text()
+p=src/'index.html'; s=re.sub(r'<noscript>.*?</noscript>', '', p.read_text(), flags=re.S)
 for name in ('style.css','lago.css','encontro.css','pinguim.css','pinheiro.css','vidro.css','linu-chat.css','cabecalho-vidro.css','menu-vidro.css','fichas.css','certificados.css','rodape.css','som-lago.css','mais-projetos.css','tecnico-mobile.css'):
     s=s.replace(f'<link rel="stylesheet" href="{name}">','<style>\n'+(src/name).read_text()+'\n</style>')
-for name in ('perfil.js','app.js','scene.js','intro.js','menu-vidro.js','lago.js','lago-agua.js','encontro.js','linu-guia.js','pinguim.js','linu-optics.js','pinheiro.js','pinheiro-vivo.js','passagem.js','vidro.js','certificados.js','som-lago.js','projetos-flutuantes.js','tecnico-mobile.js'):
+for name in ('perfil.js','app.js','visual-load.js','scene.js','intro.js','menu-vidro.js','lago.js','lago-agua.js','encontro.js','linu-guia.js','pinguim.js','linu-optics.js','pinheiro.js','pinheiro-vivo.js','passagem.js','vidro.js','certificados.js','som-lago.js','projetos-flutuantes.js','tecnico-mobile.js'):
     css=(src/name).read_text()
     s=s.replace(f'<script src="{name}" defer></script>','')
     s=s.replace('</body>','<script>\n'+css.replace('</script',r'<\/script')+'\n</script>\n</body>')
