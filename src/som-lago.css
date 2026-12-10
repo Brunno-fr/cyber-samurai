@@ -1,0 +1,47 @@
+/* Apenas o desenho é visível; a área de toque e o foco permanecem. */
+.lake-header .lake-audio{
+ position:fixed;display:flex;align-items:center;gap:3px;inset-block-start:max(12px,env(safe-area-inset-top));
+ inset-inline-start:max(16px,calc((100% - 1136px)/2),env(safe-area-inset-left));
+}
+.lake-header :is(.lake-sound,.lake-effects){
+ position:relative;width:44px;height:44px;display:grid;place-items:center;padding:0;
+ border:0;border-radius:8px;background:none;box-shadow:none;
+ color:#c8eafa;cursor:pointer;
+}
+.lake-header :is(.lake-sound,.lake-effects)[hidden]{display:none}
+.lake-sound .sound-glyph{
+ display:block;width:29px;height:29px;pointer-events:none;
+ filter:drop-shadow(0 0 1px #031020) drop-shadow(0 2px 2px #020912);
+ transition:color .2s,filter .2s,transform .2s;
+}
+.lake-sound .sound-speaker{stroke:url(#sound-ice);fill:url(#sound-glass)}
+.lake-header .lake-sound[aria-pressed=true]{color:#8fe1ff}
+.lake-sound[aria-pressed=false] .sound-on,.lake-sound[aria-pressed=true] .sound-off{display:none}
+@media(hover:hover){
+ .lake-sound:hover .sound-glyph{color:#e9fbff;transform:translateY(-1px);filter:drop-shadow(0 1px 2px #020912) drop-shadow(0 0 4px #8ddfff7d)}
+}
+.sound-glint{opacity:.36}
+.lake-sound:is(:hover,:focus-visible) .sound-glint{animation:sound-glass-shine 2.4s ease-in-out infinite}
+@keyframes sound-glass-shine{
+ 0%,100%{transform:translateY(-3px);opacity:.23}
+ 52%{transform:translateY(9px);opacity:.65}
+}
+.lake-header :is(.lake-sound,.lake-effects):focus-visible{outline:2px solid #b9f0ff;outline-offset:1px}
+@media(prefers-reduced-motion:reduce){.lake-sound .sound-glyph{transition:none}.lake-sound:is(:hover,:focus-visible) .sound-glint{animation:none}.lake-sound:hover .sound-glyph{transform:none}}
+@media(forced-colors:active){
+ .lake-header .lake-sound{color:ButtonText}
+ .lake-header .lake-sound[aria-pressed=true]{color:Highlight}
+ .lake-sound .sound-glyph{filter:none}
+ .lake-sound .sound-speaker{stroke:currentColor;fill:none}
+ .lake-sound .sound-glint{display:none}
+}
+
+/* Tecla aprovada: onda acesa e traço reto são distinguíveis sem depender da cor. */
+.lake-effects img{
+ display:block;width:40px;height:40px;pointer-events:none;
+ filter:drop-shadow(0 2px 3px #020912);
+}
+.lake-effects[aria-pressed=false] .effects-on,.lake-effects[aria-pressed=true] .effects-off{display:none}
+.lake-effects[aria-pressed=true] .effects-on{filter:drop-shadow(0 2px 3px #020912) drop-shadow(0 0 4px #68d8ff77)}
+@media(prefers-reduced-motion:no-preference){.lake-effects:active img{transform:translateY(1px)}}
+@media(forced-colors:active){.lake-effects img{filter:none!important}}

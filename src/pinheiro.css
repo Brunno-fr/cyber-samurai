@@ -1,0 +1,153 @@
+.tree-trail{--trail-light:#9deaff}
+.tree-trail .section-heading{margin-bottom:clamp(13px,2.2vw,26px)}
+.tree-trail .section-heading h2,.tree-trail .contact h2{font-size:clamp(1.6rem,3.35vw,2.9rem);line-height:1.04}
+.tree-trail .about-grid{grid-template-columns:1fr;gap:10px}
+.tree-trail .about-panel,.tree-trail .manifesto{padding:clamp(14px,2.2vw,24px)}
+.tree-trail .manifesto blockquote{font-size:clamp(.98rem,1.6vw,1.2rem)}
+.tree-projects{display:grid;gap:9px}
+.tree-project{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:0 12px;align-items:center;color:#edf8ff;text-decoration:none;background:linear-gradient(115deg,#193244,#102432);border:1px solid #48718a75;border-radius:12px;padding:10px 12px;transition:background-color .2s,border-color .2s;min-width:0}
+.tree-project:hover,.tree-project:focus-visible{border-color:#95dff9}
+.tree-project:focus-visible,.trail-studies summary:focus-visible{outline:2px solid #a4e7ff;outline-offset:3px}
+.tree-project-icon{width:clamp(37px,5vw,54px);height:auto;aspect-ratio:1;object-fit:contain;display:block}
+.tree-project-name{display:grid;min-width:0;gap:2px}
+.tree-project-name strong{font-size:clamp(.92rem,1.65vw,1.12rem);line-height:1.25;overflow-wrap:anywhere}
+.tree-project-area,.tree-project-github{font:650 .63rem/1.35 var(--mono);letter-spacing:.045em;color:#a4dae9}
+.tree-project-github{white-space:nowrap}
+.tree-project-reveal{display:grid;grid-column:2/-1;grid-template-rows:1fr;color:#c0d6e2;font-size:.86rem;line-height:1.45}
+.tree-project-reveal>span{overflow:hidden;min-height:0}
+.tree-project-reveal>span::before{content:'';display:block;height:6px}
+@media(hover:hover) and (pointer:fine){
+ .tree-project-reveal{grid-template-rows:0fr;opacity:0;transition:grid-template-rows .24s ease,opacity .2s}
+ .tree-project:hover .tree-project-reveal,.tree-project:focus-visible .tree-project-reveal{grid-template-rows:1fr;opacity:1}
+}
+.trail-studies{margin-top:14px;color:#c8e4f3;font-size:.9rem}
+.trail-studies summary{cursor:pointer;width:fit-content;padding:6px 2px}
+.tree-trail .trail-studies .projects{margin-top:10px;grid-template-columns:1fr}
+.trail-certs{padding:clamp(13px,2.4vw,24px);display:flex;align-items:flex-start;gap:13px;color:#e6f5fe}
+.trail-certmark{display:grid;place-items:center;flex:0 0 34px;color:var(--trail-light)}.trail-certmark svg{width:32px;height:32px}
+.trail-certs p{margin:.25rem 0 0;color:#a8c5d7;line-height:1.45;font-size:.9rem}
+.tree-trail .contact{grid-template-columns:1fr;padding:clamp(16px,3vw,30px)}
+.tree-trail .contact-mark{display:none}
+.tree-trail .contact .actions{flex-wrap:wrap;gap:8px}
+/* Percurso contínuo: o scroll nativo move fundo e primeiro plano em velocidades distintas. */
+.tree-trail.walk{position:relative;isolation:isolate;background:#07121c;--walk-vh:100svh}
+.walk-stage{position:sticky;top:0;height:var(--walk-vh);z-index:0;pointer-events:none}
+.walk-world,.walk-view,.walk-scrim,.walk-mist{position:absolute;inset:0;width:100%;height:100%}
+.walk-world{overflow:hidden;isolation:isolate;z-index:-1}
+.walk-view{opacity:0;background:#07121c;overflow:hidden;--focus:50% 56%}
+.walk-view[data-view="0"]{opacity:1}
+.walk-view[data-view="1"]{--focus:49% 54%}
+.walk-view[data-view="2"]{--focus:40% 59%}
+.walk-view[data-view="3"]{--focus:50% 52%}
+.walk[data-ready] .walk-view{opacity:var(--scene-alpha,0)}
+/* O navegador desenha a arte no tamanho projetado, sem ampliar uma camada já rasterizada. */
+.walk-shot,.walk-life,.walk-water-layer{position:absolute;inset:auto;left:var(--cam-left,0px);top:var(--cam-top,0px);width:var(--cam-w,100%);height:var(--cam-h,100%);object-fit:cover;object-position:var(--focus)}
+.walk-shot{display:block}
+.walk-mist{inset:-15%;width:130%;height:130%;opacity:var(--haze,.17);background:radial-gradient(ellipse at 32% 55%,#9edbfa55,transparent 45%),radial-gradient(ellipse at 70% 28%,#b6deed30,transparent 45%);mix-blend-mode:screen;transform:translate3d(var(--mist-x,0%),var(--mist-y,0%),0)}
+.walk-scrim{background:linear-gradient(90deg,#06101b21,transparent 10%,#07142080 36%,#071420a0 50%,#07142080 64%,transparent 90%,#06101b21),linear-gradient(0deg,#050e19b8,transparent 35%,transparent 76%,#06101b76)}
+.walk-map-rail{position:sticky;top:0;height:var(--walk-vh);margin-top:calc(-1 * var(--walk-vh));z-index:5;pointer-events:none}
+.walk-map{position:absolute;left:max(10px,env(safe-area-inset-left));bottom:max(25px,env(safe-area-inset-bottom));width:clamp(128px,12vw,166px);display:grid;pointer-events:auto;isolation:isolate;background:#091723f2;border:1px solid #7ea8c671;border-radius:13px;overflow:hidden;box-shadow:0 14px 44px #02070eaa;color:#eff9ff}
+.walk-map-art{position:relative;aspect-ratio:2/3;overflow:hidden;background:#102536}
+.walk-map-art img,.walk-map-route{position:absolute;inset:0;width:100%;height:100%;display:block}
+.walk-map-art::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#091723ac,transparent 30%);pointer-events:none}
+.walk-map-route{z-index:1;overflow:visible}
+.trail-guide,.trail-progress{fill:none;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.trail-guide{stroke:#c5eeff52;stroke-width:1.2}
+.trail-progress{stroke:#85e6ff;stroke-width:1.75;filter:drop-shadow(0 0 2px #36c9ffbb)}
+.walk-waypoints circle{fill:#163448;stroke:#b7dbeb;stroke-width:.9;vector-effect:non-scaling-stroke}
+.walk-map-mark{fill:#e8faff;stroke:#70dfff;stroke-width:1;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 4px #65dfff)}
+.walk-map-detail{padding:9px 9px 6px;display:grid;gap:5px;align-content:center}
+.walk-overline{font:700 .6rem/1.15 var(--mono);letter-spacing:.08em;color:#add6e8}
+.walk-place{font:650 .75rem/1.18 system-ui,sans-serif;min-height:2.36em;display:grid;align-content:center;overflow-wrap:anywhere}
+.walk-map-links{display:grid;grid-template-columns:repeat(4,1fr);gap:3px}
+.walk-map-links a{display:grid;place-items:center;min-height:30px;border-radius:5px;text-decoration:none;font:650 .62rem/1 var(--mono);color:#b5cfdf;border:1px solid transparent}
+.walk-map-links a[aria-current]{color:#d7f8ff;background:#1b4054;border-color:#548da6}
+.walk-map-links a:hover,.walk-map-links a:focus-visible{color:#fff;outline:1px solid #b1eaff;outline-offset:-1px}
+.walk .trail-content{position:relative;z-index:3;margin:calc(-1 * var(--walk-vh)) auto 0;max-width:1260px;padding:0 clamp(20px,4vw,60px);pointer-events:none}
+.walk .trail-section{box-sizing:border-box;width:min(650px,100%,calc(100vw - 300px));margin-inline:auto;min-height:max(82svh,505px);display:flex;flex-direction:column;justify-content:center;padding:clamp(68px,11svh,118px) 0;pointer-events:none}
+.walk .trail-section :is(a,summary,button,input){pointer-events:auto}
+.walk .trail-section:last-child{min-height:max(95svh,540px)}
+.walk .section-heading h2{color:#f3faff;text-shadow:0 4px 30px #05121c}
+.walk .section-heading p,.walk .section-heading .index{color:#d6eaf5;text-shadow:0 1px 9px #06111a,0 1px 4px #06111a}
+.walk .about-panel,.walk .manifesto,.walk .trail-certs,.walk .contact{background:#102534f5;border-color:#60889b80;box-shadow:0 8px 34px #040e18a0}
+.walk .tree-project{background:linear-gradient(110deg,#172f40fa,#0f2231fa);box-shadow:0 6px 28px #040d1880}
+.walk .trail-studies{color:#d5f2ff}
+.walk .trail-studies summary{text-shadow:0 2px 10px #091424}
+/* No tablet e no celular a régua horizontal deixa livre a área dos títulos. */
+@media(max-width:900px){
+ .walk .trail-section{width:min(100%,650px)}
+ .walk-map{
+  top:auto;bottom:max(8px,env(safe-area-inset-bottom));left:max(6px,env(safe-area-inset-left));
+  width:min(218px,calc(100% - 124px - env(safe-area-inset-left)));
+  grid-template-columns:42px minmax(0,1fr);border-radius:11px;
+ }
+ .walk-map-art{aspect-ratio:auto;min-height:63px}
+ .walk-map-detail{padding:4px 5px;gap:2px}
+ .walk-map-links a{min-height:30px}
+ .walk-overline{display:none}
+ .walk-place{font-size:.68rem;min-height:2.36em}
+ .walk .trail-section :is(a,button,summary,input){scroll-margin-bottom:86px}
+}
+@media(max-width:760px){
+ .walk-scrim{background:linear-gradient(180deg,#0615223d,transparent 26%,#08152150 38%,#081623dd 64%,#091623fa 97%)}
+ .walk-view[data-view="1"]{--focus:56% 54%}
+ .walk-view[data-view="2"]{--focus:29% 59%}
+ .walk .trail-content{padding:0 16px}
+ .walk .trail-section,.walk .trail-section:last-child{width:100%;min-height:max(93svh,575px);padding:clamp(145px,40svh,330px) 0 75px;justify-content:flex-end}
+ .walk .trail-section[id=projetos]{padding-top:clamp(136px,28svh,240px)}
+ .tree-project{padding:8px;column-gap:7px}
+ .tree-project-reveal{grid-column:1/-1;grid-template-rows:1fr;opacity:1}
+ .tree-project-area{font-size:.56rem}
+}
+@media(max-width:365px){.tree-project-github{font-size:.53rem}.tree-project-icon{width:32px}}
+@media(max-height:540px) and (min-width:901px){
+ .walk-map{width:108px;bottom:12px}
+ .walk-map-detail{padding:5px;gap:2px}
+}
+@media(prefers-reduced-motion:reduce){
+ .tree-trail.walk{--walk-vh:min(55svh,410px)}
+ .walk-stage,.walk-map-rail{position:relative}
+ .walk-shot{transform:none}
+ .walk-mist, .walk-map{top:auto;bottom:15px}
+ .walk .trail-content{margin:0 auto}
+ .walk .trail-section,.walk .trail-section:last-child{min-height:0;padding:34px 0;width:min(100%,650px);margin:0 auto}
+}
+.walk[data-ready] .walk-view[data-reveal]{mask-image:radial-gradient(ellipse farthest-corner at var(--entry),#000 var(--open),transparent var(--edge))}
+.walk .trail-section :is(.section-heading,.panel,.tree-projects,.trail-studies){pointer-events:auto}
+
+/* A mesma luz fria da cena principal, aplicada somente à pintura da trilha e ao mapa. */
+.walk-grade-def{position:absolute;pointer-events:none}
+.walk-map-art img{filter:url(#walk-blue-grade)}
+.walk-life,.walk-water-layer{pointer-events:none}
+.walk-life[hidden],.walk-water-layer[hidden]{display:none}
+@media(prefers-reduced-motion:reduce){.walk-life,.walk-water-layer{display:none!important}}
+
+/* Legibilidade em uma faixa localizada: a saída do tronco e a margem do lago
+   conservam detalhe, sem tingir toda a paisagem para escurecer os cartões. */
+.walk-scrim{
+ background:linear-gradient(90deg,#08162517 3%,transparent 30%,#08152329 44%,#081523a9 65%,#081523dd 100%),
+ linear-gradient(0deg,#050e197d,transparent 33%,transparent 78%,#07152255);
+}
+@media(max-width:760px){
+ .walk-scrim{background:linear-gradient(180deg,#06152232,transparent 26%,#08152142 42%,#081623de 69%,#091623fa 98%)}
+}
+@media(prefers-reduced-motion:reduce){
+ .walk-scrim{background:linear-gradient(0deg,#0714219e,transparent 68%)}
+}
+
+/* Mesma faixa de névoa dos dois lados do corte. A arte e a navegação não são transformadas. */
+#inicio{--passage-length:clamp(115px,26svh,265px);--passage-blue:#101f31}
+.seam-out,.seam-in{position:absolute;inset-inline:0;overflow:hidden;pointer-events:none;height:var(--passage-length)}
+.seam-out{bottom:0;z-index:3;background:linear-gradient(180deg,transparent 33%,#0e1d2d2b 65%,var(--passage-blue) 100%)}
+.seam-in{top:0;z-index:2;background:linear-gradient(180deg,var(--passage-blue) 0%,#0e1d2d66 22%,transparent 78%)}
+.seam-cloud{position:absolute;inset-inline:-13%;height:200%;opacity:var(--passage-fog,0);transform:translateX(var(--passage-shift,0%));pointer-events:none;
+ background:
+  radial-gradient(ellipse 47% 14% at 48% 49%,#b3d6e9bc 0%,#779ab975 46%,transparent 100%),
+  radial-gradient(ellipse 39% 27% at 70% 52%,#9ec8e787 0%,#577c9f51 43%,transparent 100%),
+  radial-gradient(ellipse 41% 24% at 30% 44%,#92bddb77 0%,#5d83a766 42%,transparent 100%),
+  radial-gradient(ellipse 58% 28% at 50% 50%,#527695ad,#2e4d6f66 55%,transparent 100%);
+}
+.seam-out .seam-cloud{top:0}
+.seam-in .seam-cloud{bottom:0}
+@media(max-width:760px){#inicio{--passage-length:clamp(65px,14svh,135px)}}
+@media(prefers-reduced-motion:reduce){.seam-cloud{display:none}.seam-out,.seam-in{height:clamp(32px,7svh,66px)}}

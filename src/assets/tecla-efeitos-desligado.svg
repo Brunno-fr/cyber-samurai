@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" width="44" height="44" fill="none" aria-hidden="true">
+ <defs>
+ <linearGradient id="bevel" x1="7" y1="5" x2="35" y2="39" gradientUnits="userSpaceOnUse"><stop stop-color="#a3bacb"/><stop offset=".28" stop-color="#647f94"/><stop offset=".55" stop-color="#28435b"/><stop offset=".84" stop-color="#829bad"/><stop offset="1" stop-color="#274763"/></linearGradient>
+ <linearGradient id="glass" x1="11" y1="6" x2="33" y2="39" gradientUnits="userSpaceOnUse"><stop stop-color="#294352" stop-opacity=".95"/><stop offset=".43" stop-color="#1d3349" stop-opacity=".89"/><stop offset=".69" stop-color="#0e2741" stop-opacity=".93"/><stop offset="1" stop-color="#1c3346" stop-opacity=".94"/></linearGradient>
+ <linearGradient id="shine" x1="9" y1="6" x2="36" y2="31" gradientUnits="userSpaceOnUse"><stop stop-color="#e5f6ff" stop-opacity=".7"/><stop offset=".47" stop-color="#a3d9f0" stop-opacity=".05"/><stop offset=".76" stop-color="#ddf9ff" stop-opacity=".27"/><stop offset="1" stop-color="#4787b0" stop-opacity=".05"/></linearGradient>
+ </defs>
+ <path d="M12.5 7h19c4.4 0 7 2.9 7 7.2v17.4c0 4.5-2.6 7.4-7 7.4h-19c-4.4 0-7-2.9-7-7.4V14.2c0-4.3 2.6-7.2 7-7.2Z" fill="#070f20" stroke="url(#bevel)" stroke-width="1.25"/>
+ <rect x="5.5" y="5" width="33" height="32.2" rx="7.3" fill="url(#glass)" stroke="url(#bevel)" stroke-width="1.3"/>
+ <rect x="7.6" y="7" width="28.8" height="28.2" rx="5.7" stroke="url(#shine)" stroke-width="1.05"/>
+ <path d="M10 12.5c.4-2.2 1.7-3.1 3.9-3.1h15.7" stroke="#e7f8ff" opacity=".24" stroke-linecap="round"/>
+ <path d="M14 22h16" stroke="#b3c7d3" stroke-width="1.65" stroke-linecap="round"/>
+ <path d="M19 31.1h6" stroke="#bed3e0" stroke-width="1.35" stroke-linecap="round" opacity=".28"/>
+ </svg>

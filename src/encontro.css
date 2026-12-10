@@ -1,0 +1,39 @@
+/* A costura é uma extensão pintada das duas artes, não um painel sobre elas. */
+.technical-universe{position:relative;isolation:isolate}
+.technical-front{
+ position:relative;z-index:2;--join-pre:46px;--join-post:44px;
+ display:grid;align-items:center;min-height:clamp(172px,18.8vw,258px);
+}
+.technical-front > .technical-heading{
+ position:relative;z-index:1;width:100%;
+ padding-top:clamp(18px,3.15vw,44px);padding-bottom:clamp(17px,2.9vw,40px);
+ text-shadow:0 2px 11px #06121c,0 2px 24px #081521;
+}
+.technical-front .technical-heading p{color:#d4e7f2}
+.technical-front .technical-kicker{color:#c8e9fc}
+.painted-join{
+ position:absolute;inset:calc(-1 * var(--join-pre)) 0 calc(-1 * var(--join-post));
+ pointer-events:none;overflow:hidden;
+ -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 var(--join-pre),#000 calc(100% - var(--join-post)),transparent 100%);
+ mask-image:linear-gradient(180deg,transparent 0%,#000 var(--join-pre),#000 calc(100% - var(--join-post)),transparent 100%);
+}
+.painted-join-guide,.painted-join-aligned{display:block;position:absolute;inset:0;width:100%;height:100%}
+.painted-join-guide{object-fit:cover;object-position:center 53%}
+.painted-join-aligned{visibility:hidden}
+.technical-front[data-join-ready] .painted-join-aligned{visibility:visible}
+.technical-front[data-join-ready] .painted-join-guide{visibility:hidden}
+.painted-join::after{
+ content:"";position:absolute;inset:0;pointer-events:none;
+ background:radial-gradient(ellipse 49% 38% at 29% 46%,#07162186,transparent 100%);
+}
+@media(max-width:820px){
+ .technical-front{--join-pre:35px;--join-post:24px;min-height:clamp(147px,44vw,209px)}
+ .technical-front > .technical-heading{padding-block:19px 29px}
+ .painted-join-guide{object-position:right center}
+ .painted-join::after{background:radial-gradient(ellipse 78% 39% at 36% 42%,#07152193,transparent 100%)}
+}
+
+/* Em telas acima de 1920px, a abertura já é de ponta a ponta. A mesma
+   largura na cena técnica mantém a arte e a costura sem colunas laterais. */
+.technical-universe .cinematic .art-shell,
+.technical-universe .cinematic.fill-screen .art-shell{max-width:none}

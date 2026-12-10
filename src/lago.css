@@ -1,0 +1,186 @@
+/* Prólogo. A arte permanece fixa; só a superfície da água e a captura ganham movimento. */
+.presentation.lake-intro{
+ position:relative;isolation:isolate;display:grid;align-items:center;
+ min-height:clamp(535px,calc(100svh - 64px),815px);padding:0;
+ background:#0c1925;
+}
+.lake-scene{position:absolute;z-index:-2;inset:0;overflow:hidden;pointer-events:none}
+.lake-scene svg{display:block;width:100%;height:100%}
+.lake-scene::after{
+ content:"";position:absolute;inset:0;
+ background:
+  linear-gradient(90deg,#09152185 0%,#0915216e 24%,#09152132 40%,transparent 58%),
+  linear-gradient(0deg,#0e1b2724 0%,#0e1b2700 13%);
+}
+.lake-content{width:100%;padding-top:clamp(3.2rem,8vh,7rem);padding-bottom:clamp(104px,12vh,125px)}
+.lake-intro .portfolio-intro{width:min(600px,46vw);text-shadow:0 2px 16px #030a13b3}
+.lake-intro .portfolio-intro h1.typed-heading{font-size:clamp(2.6rem,5.04vw,5.55rem);max-width:none}
+.lake-intro .portfolio-intro .lead{color:#c8d9e8;max-width:49ch}
+.lake-intro .intro-terminal{max-width:490px;background:#091721f2}
+.lake-next{
+ position:absolute;inset-inline:0;bottom:clamp(43px,7svh,64px);z-index:2;margin-inline:auto;
+ display:grid;place-items:center;width:52px;height:52px;
+ --lake-arrow-curvature:17px;--metal-inner-radius:calc(var(--lake-arrow-curvature) - 2px);border-radius:var(--lake-arrow-curvature);
+}
+.lake-next svg{position:relative;display:block;color:#e1f6ff}
+.lake-next:focus-visible{outline:2px solid #a7e7ff;outline-offset:4px}
+.lake-shivers path{
+ fill:none;stroke:#bde8fa;stroke-linecap:round;stroke-width:1.45;
+ opacity:.075;transform-box:fill-box;transform-origin:center;
+ animation:lake-flow 6.7s var(--delay,0s) ease-in-out infinite;
+}
+.lake-rings ellipse{
+ fill:none;stroke:#b9e6f5;stroke-width:1.5;opacity:0;
+ transform-box:fill-box;transform-origin:center;
+ animation:lake-ring 8s var(--delay,0s) linear infinite;
+}
+.lake-fish-body{transform-origin:0 0;animation:lake-fish-body 8s ease-in-out infinite}
+.lake-fish-tail{transform-origin:0 23px;animation:lake-fish-tail 8s ease-in-out infinite}
+.lake-spray{opacity:0;animation:lake-spray 8s ease-out infinite}
+.lake-intro:not([data-lake-active]) :is(.lake-shivers path,.lake-rings ellipse,.lake-fish-body,.lake-fish-tail,.lake-spray){animation-play-state:paused}
+@keyframes lake-flow{
+ 0%,100%{opacity:.04;transform:translateX(-5px) scaleX(.8)}
+ 44%{opacity:.32;transform:translateX(4px) scaleX(1.07)}
+ 70%{opacity:.11;transform:translateX(8px) scaleX(.91)}
+}
+@keyframes lake-ring{
+ 0%,34%{opacity:0;transform:scale(.22)}
+ 36%{opacity:.43;transform:scale(.3)}
+ 48%{opacity:.14;transform:scale(.79)}
+ 64%,100%{opacity:0;transform:scale(1.2)}
+}
+@keyframes lake-fish-body{
+ 0%,26%,100%{transform:rotate(-8deg)}
+ 35%{transform:rotate(9deg)}
+ 43%{transform:rotate(-12deg)}
+ 55%{transform:rotate(1deg)}
+ 69%{transform:rotate(-8deg)}
+}
+@keyframes lake-fish-tail{
+ 0%,26%,62%,100%{transform:rotate(0deg)}
+ 33%,44%{transform:rotate(17deg)}
+ 38%,49%{transform:rotate(-15deg)}
+}
+@keyframes lake-spray{
+ 0%,33%,52%,100%{opacity:0;transform:translateY(2px)}
+ 36%{opacity:.6;transform:translateY(0)}
+ 43%{opacity:.25;transform:translateY(-5px)}
+}
+@media(max-width:820px){
+ .presentation.lake-intro{display:flex;flex-direction:column;min-height:0}
+ .lake-content{padding-top:clamp(2.1rem,7vw,3.6rem);padding-bottom:15px}
+ .lake-next{bottom:35px;width:48px;height:48px;--lake-arrow-curvature:15px}
+ .lake-intro .portfolio-intro{width:min(100%,580px)}
+ .lake-intro .portfolio-intro h1.typed-heading{font-size:clamp(2.07rem,7.6vw,4.3rem)}
+ .lake-intro .portfolio-intro .lead{margin-bottom:1rem}
+ .lake-scene{position:relative;inset:auto;z-index:0;order:2;width:100%;height:clamp(250px,79vw,440px);margin-top:-.3rem}
+ .lake-scene::after{background:linear-gradient(180deg,#0c1925,transparent 18%,transparent 88%,#0e1b271e)}
+}
+@media(prefers-reduced-motion:reduce){
+ .lake-intro :is(.lake-shivers path,.lake-rings ellipse,.lake-fish-body,.lake-fish-tail,.lake-spray){animation:none}
+}
+/* No celular, o atalho não cobre a cesta nem a linha de pesca. */
+@media(max-width:820px){
+ body:has(.lake-intro[data-lake-active]) .pg-widget{
+  left:max(12px,env(safe-area-inset-left));right:auto;
+ }
+}
+
+/* Recortes locais sobre a própria arte: chão, varas e cesto ficam ancorados. */
+.lake-actors :is(use,.lake-samurai-head){transform-box:view-box;transform:translate(0,0)}
+.lake-samurai-breath{
+ transform-origin:1143px 566px;
+ animation:lake-samurai-breath 6.4s cubic-bezier(.45,.05,.48,.94) infinite;
+}
+.lake-samurai-head{
+ transform-origin:1157px 401px;
+ animation:lake-samurai-look 13.4s ease-in-out infinite;
+}
+.lake-linu-breath{
+ transform-origin:1343px 637px;
+ animation:lake-linu-breath 4.8s .25s cubic-bezier(.45,.05,.48,.94) infinite;
+}
+.lake-linu-head{
+ transform-origin:1334px 535px;
+ animation:lake-linu-look 8s ease-in-out infinite;
+}
+.lake-intro:not([data-lake-active]) :is(.lake-actors use,.lake-samurai-head,.lake-cast-ripple){animation-play-state:paused}
+.lake-hair-tips{
+ transform-origin:1114px 354px;
+ animation:lake-hair-breeze 10.8s -.8s cubic-bezier(.38,.08,.49,.95) infinite;
+}
+@keyframes lake-hair-breeze{
+ 0%,100%{transform:none}
+ 19%{transform:translate(-.34px,-.45px) rotate(1.25deg)}
+ 38%{transform:translate(-.8px,-.26px) rotate(2.05deg)}
+ 52%{transform:translate(-.31px,.22px) rotate(.6deg)}
+ 67%{transform:translate(.24px,.16px) rotate(-1.05deg)}
+ 82%{transform:translate(-.22px,-.17px) rotate(.86deg)}
+}
+.lake-cast-ripple{
+ transform-box:fill-box;transform-origin:center;
+ animation:lake-cast-ripple 6.4s var(--cast-delay,-.1s) ease-out infinite;
+}
+@keyframes lake-cast-ripple{
+ 0%,100%{opacity:0;transform:scale(.41)}
+ 19%{opacity:.31}
+ 58%{opacity:.14}
+ 89%{opacity:0;transform:scale(1.25)}
+}
+@keyframes lake-samurai-breath{
+ 0%,100%{transform:none}
+ 43%{transform:translate(.25px,-.6px) scale(1.008,1.021)}
+}
+@keyframes lake-samurai-look{
+ 0%,22%,100%{transform:none}
+ 36%,41%{transform:translate(.3px,.2px) rotate(1.2deg)}
+ 63%,73%{transform:translate(-.45px,.1px) rotate(-.72deg)}
+}
+@keyframes lake-linu-breath{
+ 0%,100%{transform:none}
+ 42%{transform:translate(-.14px,-.45px) scale(1.018,1.028)}
+}
+@keyframes lake-linu-look{
+ 0%,23%,77%,100%{transform:none}
+ 37%,43%{transform:translate(.8px,.48px) rotate(2.2deg)}
+ 59%{transform:translate(-.3px,-.65px) rotate(-.85deg)}
+}
+@media(prefers-reduced-motion:reduce){
+ .lake-actors{display:none}
+ .lake-actors :is(use,.lake-samurai-head){animation:none}
+ .lake-cast-ripple{animation:none}
+}
+
+/* Brisa da abertura. Só as pontas das copas cedem, em fases diferentes. */
+.lake-canopy{transform-box:view-box;animation:lake-canopy-breeze 12.5s cubic-bezier(.38,.01,.5,.98) infinite}
+.lake-canopy-a{transform-origin:1210px 51px}
+.lake-canopy-b{transform-origin:1514px 89px;animation-duration:15.2s;animation-delay:-5.2s}
+@keyframes lake-canopy-breeze{
+ 0%,100%{transform:none}
+ 25%{transform:translate(.6px,.3px) rotate(-.62deg)}
+ 44%{transform:translate(1px,0) rotate(.85deg)}
+ 63%{transform:translate(-.38px,.4px) rotate(-.34deg)}
+ 76%{transform:translate(.62px,0) rotate(.31deg)}
+}
+.lake-leaf{
+ opacity:0;
+ transform-box:fill-box;transform-origin:center;
+ animation:lake-leaf-fall var(--dur) var(--delay) linear infinite;
+}
+@keyframes lake-leaf-fall{
+ 0%,7%{opacity:0;transform:translate(0,0) rotate(-35deg) scale(var(--mass))}
+ 15%{opacity:.70;transform:translate(calc(var(--dx)*.2),calc(var(--dy)*.11)) rotate(21deg) scale(var(--mass))}
+ 32%{opacity:.77;transform:translate(calc(var(--dx)*.46),calc(var(--dy)*.34)) rotate(-34deg) scale(var(--mass))}
+ 49%{opacity:.42;transform:translate(calc(var(--dx)*.61),calc(var(--dy)*.60)) rotate(33deg) scale(calc(var(--mass)*.82),calc(var(--mass)*.54))}
+ 63%{opacity:.64;transform:translate(calc(var(--dx)*.83),calc(var(--dy)*.81)) rotate(-14deg) scale(var(--mass))}
+ 76%,100%{opacity:0;transform:translate(var(--dx),var(--dy)) rotate(36deg) scale(calc(var(--mass)*.74))}
+}
+.lake-optical-water{visibility:hidden}
+.lake-intro[data-lake-optics][data-lake-active] .lake-optical-water{visibility:visible}
+.lake-optical-water canvas{display:block;width:100%;height:100%}
+.lake-intro:not([data-lake-active]) :is(.lake-canopy,.lake-leaf){animation-play-state:paused}
+.lake-intro[data-lake-optics] .lake-shivers{display:none}
+@media(prefers-reduced-motion:reduce){
+ .lake-intro :is(.lake-wind,.lake-optical-water){display:none}
+ .lake-intro :is(.lake-canopy,.lake-leaf){animation:none}
+}

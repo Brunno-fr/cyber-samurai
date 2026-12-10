@@ -1,0 +1,18 @@
+.mobile-pan-tip{display:none}
+@media(max-width:600px) and (orientation:portrait) and (pointer:coarse){
+ #habilidades .technical-heading .mobile-pan-tip{
+  display:flex;align-items:center;gap:7px;margin-top:9px;
+  color:#e0f3fc;font:600 .74rem/1.4 system-ui,sans-serif;
+ }
+ .mobile-pan-tip svg{flex:none;color:#a0e5ff}
+ #habilidades #cinematic{
+  overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;
+  scrollbar-width:none;touch-action:pan-x pan-y pinch-zoom;scroll-behavior:auto;
+ }
+ #habilidades #cinematic::-webkit-scrollbar{display:none}
+ #habilidades #cinematic:focus-visible{outline:2px solid #abecff;outline-offset:-3px}
+ #habilidades #cinematic .seam-out{width:150%;inset-inline-end:auto}
+ #habilidades #cinematic .art-shell{
+  width:150%;max-width:none;margin-inline:0;justify-self:start;touch-action:pan-x pan-y pinch-zoom;
+ }
+}
