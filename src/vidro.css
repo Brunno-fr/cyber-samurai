@@ -1,0 +1,58 @@
+/* Vidro só nos cartões da travessia, não no mapa, no terminal ou no cenário. */
+.walk .trail-section [data-trail-glass]{
+ --glass-x:25%;--glass-turn:119deg;--glass-power:.42;--glass-r:14px;
+ position:relative;
+ border:1px solid #7dafc091;border-radius:var(--glass-r);
+ color:#f1faff;
+ background:linear-gradient(142deg,#172f43,#0d2032 70%,#112b3d);
+ box-shadow:inset 0 1px #e2f7ff26,inset 0 -1px #010e198c,0 10px 30px #040c1680;
+}
+.walk .trail-section [data-trail-glass] :is(p,blockquote,.tree-project-reveal){
+ color:#d6e9f4;
+}
+.walk .trail-section [data-trail-glass] :is(.small-label,.tree-project-area,.tree-project-github){
+ color:#b8deef;
+}
+.walk .trail-section [data-trail-glass]::before{
+ content:"";position:absolute;inset:-1px;padding:1px;border-radius:inherit;pointer-events:none;
+ background:
+  radial-gradient(ellipse 32% 160% at var(--glass-x) -10%,#def5fff0 0%,#9cdcf3aa 37%,transparent 83%),
+  linear-gradient(var(--glass-turn),#a6d8ec38 0%,transparent 35%,transparent 70%,#8cccdd9e 100%);
+ opacity:var(--glass-power);
+ -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+ mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+ -webkit-mask-composite:xor;
+ mask-composite:exclude;
+}
+.walk .trail-section [data-trail-glass]::after{
+ content:"";position:absolute;inset:2px;border-radius:calc(var(--glass-r) - 2px);pointer-events:none;
+ box-shadow:inset 0 1px #d2f5ff35,inset 1px 0 #b3e9ff12,inset -1px -1px #35739826;
+}
+@supports ((backdrop-filter:blur(6px)) or (-webkit-backdrop-filter:blur(6px))){
+ .walk .trail-section [data-trail-glass]{
+  /* O véu escuro garante contraste; a parte colore e desfoca a cena, não o texto. */
+  background:
+   radial-gradient(ellipse 55% 105% at var(--glass-x) -55%,#92c6e438,transparent 86%),
+   linear-gradient(146deg,#193c54bb 2%,#0b1c2ed9 49%,#122d43cc 92%);
+  -webkit-backdrop-filter:blur(9px) saturate(1.19);
+  backdrop-filter:blur(9px) saturate(1.19);
+ }
+ @media(max-width:760px){
+  .walk .trail-section [data-trail-glass]{
+   -webkit-backdrop-filter:blur(7px) saturate(1.14);
+   backdrop-filter:blur(7px) saturate(1.14);
+  }
+ }
+}
+.walk .trail-section :is(a,button)[data-trail-glass]:is(:focus-visible,:hover){
+ border-color:#c0e9f3;
+}
+.walk .trail-section :is(a,button)[data-trail-glass]:focus-visible{
+ outline:2px solid #b9edff;outline-offset:3px;
+}
+@media(prefers-reduced-transparency:reduce),(forced-colors:active){
+ .walk .trail-section [data-trail-glass]{
+  background:#102538;-webkit-backdrop-filter:none;backdrop-filter:none;
+ }
+ .walk .trail-section [data-trail-glass]::before,.walk .trail-section [data-trail-glass]::after{display:none}
+}

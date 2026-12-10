@@ -1,0 +1,94 @@
+/* O encerramento fica dentro da última cena, sem faixa opaca separando a arte. */
+.walk #contato{gap:clamp(12px,2vw,22px);padding-bottom:clamp(26px,6vh,60px)}
+.tree-trail .closing-contact{display:grid;gap:clamp(16px,2.4vw,24px);min-width:0}
+.closing-intro{display:grid;gap:8px}
+.closing-intro p{margin:0;color:#c9ddeb;font-size:.92rem;line-height:1.55}
+.closing-actions{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 16px;align-items:start}
+.closing-group{display:grid;gap:7px;min-width:0}
+.closing-group h3,.trail-email-label{font:650 .72rem/1.4 var(--mono);letter-spacing:.065em;text-transform:uppercase;color:#b9d9e9}
+.closing-group + .closing-group{padding-left:15px;border-left:1px solid #9bbdd133}
+.cv-actions{display:flex;gap:8px;flex-wrap:wrap}
+.cv-actions .cv-download,.trail-footer .trail-top,.trail-footer .trail-copy{
+ position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;
+ min-height:44px;padding:0 13px;border-radius:12px;--metal-inner-radius:10px;
+ border:1px solid #99bbd37d;background:#17374f;color:#f1faff;
+ white-space:nowrap;text-shadow:0 1px 3px #081522;text-decoration:none;
+ font-size:.82rem;font-weight:690;
+}
+.closing-actions .cv-download{padding-inline:9px;gap:6px}
+.cv-actions .cv-download small{color:#b8dfef;font-size:.64rem;letter-spacing:.04em}
+.cv-download svg,.trail-top svg,.trail-copy svg{color:#d0f2ff;flex:none}
+.cv-actions .cv-download:is(:hover,:focus-visible),.trail-footer .trail-top:is(:hover,:focus-visible){
+ box-shadow:0 3px 12px #0008,0 0 13px #84d7ff50;
+}
+.cv-download:focus-visible,.trail-top:focus-visible,.trail-email a:focus-visible,.trail-copy:focus-visible{outline:2px solid #b9eaff;outline-offset:3px}
+.trail-footer{
+ position:relative;isolation:isolate;
+ display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;gap:12px;
+ border-top:1px solid #a6cce451;padding:14px 0 0;color:#e6f4fc;
+}
+.trail-footer::before{
+ content:"";position:absolute;z-index:-1;pointer-events:none;
+ inset:-8px -10px -10px;
+ background:radial-gradient(ellipse 49% 51% at center,#08142186 18%,transparent 100%);
+}
+.trail-footer .trail-credit{margin:0;max-width:100%;padding-inline:8px;text-align:center;overflow-wrap:anywhere;font-size:.81rem;line-height:1.4;text-shadow:0 1px 5px #010914,0 0 10px #000;color:#e6f4fc}
+.trail-footer strong{font-weight:750}
+.trail-email{position:relative;width:100%;display:grid;justify-items:center;gap:5px;min-width:0;text-shadow:0 1px 5px #010914}
+.trail-email-actions{
+ position:relative;display:flex;align-items:center;justify-content:space-between;
+ width:min(100%,320px);gap:12px;padding:8px 9px 8px clamp(13px,3.9vw,20px);
+ border:1px solid #94d7f599;border-radius:23px;
+ background:radial-gradient(ellipse 88% 110% at 14% -28%,#8acff45c,transparent 74%),linear-gradient(155deg,#1b4667e0,#071b2de6 61%,#193e59e6);
+ box-shadow:inset 0 1px 0 #e2f8ff5c,inset 1px 0 0 #b7eeff24,inset 0 -2px 5px #9ae6ff24,0 7px 22px #020c18a6,0 0 17px #63bdfe2c;
+}
+@supports ((backdrop-filter:blur(10px)) or (-webkit-backdrop-filter:blur(10px))){
+ .trail-email-actions{
+  background:radial-gradient(ellipse 82% 145% at 13% -44%,#c6eeff93,transparent 72%),radial-gradient(ellipse 55% 105% at 100% 124%,#70d9ff4d,transparent 76%),linear-gradient(152deg,#153f60b2,#091c30d4 61%,#154668a8);
+  -webkit-backdrop-filter:blur(12px) saturate(1.34);backdrop-filter:blur(12px) saturate(1.34);
+ }
+}
+.trail-email-actions::before{
+ content:"";pointer-events:none;position:absolute;inset-inline:15px;top:0;height:1px;
+ background:linear-gradient(90deg,transparent,#eefbfffb 22%,#9bdcff9b 50%,transparent 89%);
+ box-shadow:0 1px 6px #b9edff6b;
+}
+.trail-email-actions:is(:hover,:focus-within){
+ border-color:#b4e8ff;
+ box-shadow:inset 0 1px 0 #e2f8ff70,inset 0 -2px 5px #9ae6ff30,0 5px 24px #04111fa6,0 0 20px #7ac9ff49;
+}
+.trail-email-address{min-width:0;display:grid;justify-items:start;gap:2px;padding-block:1px}
+.trail-email-label{font-size:.64rem}
+.trail-email a{min-width:0;overflow-wrap:anywhere;color:#edf9ff;font-size:clamp(.86rem,2vw,1.03rem);font-weight:650;text-decoration:underline;text-decoration-color:#8dd8ff79;text-underline-offset:4px}
+.trail-email a:hover{text-decoration-color:currentColor}
+.trail-footer .trail-copy{flex:0 0 44px;min-width:44px;padding:0;background:#174767a8;border-color:#b8e5ff9e;box-shadow:inset 0 1px 0 #effbff74,0 1px 8px #76ccff4a;align-self:center}
+.trail-footer .trail-copy[hidden]{display:none}
+#email-copy-status{min-height:1.2em;padding-inline:10px;color:#c4edff;font-size:.76rem;line-height:1.2}
+@media(max-width:1100px){.closing-actions{grid-template-columns:1fr}.closing-group + .closing-group{padding:10px 0 0;border-left:0;border-top:1px solid #9bbdd133}}
+@media(max-width:760px){
+ .trail-footer{gap:9px}
+}
+@media(max-width:900px){
+ .walk #contato{padding-bottom:calc(116px + env(safe-area-inset-bottom))}
+}
+@media(min-width:761px) and (max-width:900px){.walk #contato{padding-bottom:calc(153px + env(safe-area-inset-bottom))}}
+@media(prefers-reduced-motion:reduce){
+ .walk #contato{position:relative;padding-bottom:34px;isolation:isolate}
+ .walk #contato::before{
+  content:"";position:absolute;z-index:-1;pointer-events:none;border-radius:16px;
+  inset:0 -8px;background:linear-gradient(0deg,#0614228a,#071420d9 88%,#07121c),url("assets/trilha-raizes.webp") center bottom / cover no-repeat;
+ }
+}
+@media(prefers-reduced-transparency:reduce){
+ .trail-email-actions{backdrop-filter:none;-webkit-backdrop-filter:none;background:#102b40}
+}
+@media(forced-colors:active){
+ .trail-email-actions{border-color:CanvasText;background:Canvas;color:CanvasText;box-shadow:none}
+ .trail-email-actions::before{display:none}
+ .trail-footer .trail-copy{box-shadow:none}
+ .trail-email a{color:LinkText}
+ .trail-email-label,#email-copy-status{color:CanvasText}
+ .trail-footer::before,.walk #contato::before{display:none!important}
+ .cv-actions .cv-download,.trail-footer .trail-top,.trail-footer .trail-copy{background:ButtonFace;color:ButtonText;border-color:ButtonText}
+ .cv-actions .cv-download small,.cv-download svg,.trail-top svg,.trail-copy svg{color:inherit}
+}

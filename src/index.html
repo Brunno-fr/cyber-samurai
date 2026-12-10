@@ -1,0 +1,603 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0c1822">
+<meta name="description" content="Brunno Augusto, estudante de Engenharia da Computação. Projetos em Engenharia de IA, Desenvolvimento Full Stack e Cibersegurança.">
+<title>Brunno | Cyber Samurai</title><link rel="icon" href="assets/selo-da-lua-favicon.png" type="image/png" sizes="64x64"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="lago.css"><link rel="stylesheet" href="encontro.css"><script src="encontro.js" defer></script><script src="lago.js" defer></script><script src="lago-agua.js" defer></script><script src="perfil.js" defer></script><script src="app.js" defer></script><script src="scene.js" defer></script><script src="intro.js" defer></script>
+<link rel="stylesheet" href="pinguim.css"><link rel="stylesheet" href="linu-chat.css"><link rel="stylesheet" href="cabecalho-vidro.css"><link rel="stylesheet" href="menu-vidro.css"><link rel="stylesheet" href="fichas.css"><script src="menu-vidro.js" defer></script><script src="linu-guia.js" defer></script><script src="pinguim.js" defer></script><script src="linu-optics.js" defer></script><link rel="stylesheet" href="pinheiro.css"><script src="pinheiro.js" defer></script><script src="pinheiro-vivo.js" defer></script><script src="passagem.js" defer></script><link rel="stylesheet" href="vidro.css"><script src="vidro.js" defer></script>
+<link rel="stylesheet" href="certificados.css"><script src="certificados.js" defer></script>
+<link rel="stylesheet" href="rodape.css"><link rel="stylesheet" href="mais-projetos.css"><script src="projetos-flutuantes.js" defer></script><link rel="stylesheet" href="som-lago.css"><script src="som-lago.js" defer></script>
+<link rel="stylesheet" href="tecnico-mobile.css"><script src="tecnico-mobile.js" defer></script>
+</head>
+<body id="topo">
+<a class="skip" href="#inicio">Ir para o conteúdo</a>
+<header class="header lake-header">
+  <div class="lake-header-art" aria-hidden="true"><svg viewBox="1265 0 407 340" preserveAspectRatio="xMaxYMin slice" focusable="false"><use href="#lake-plate"/></svg></div>
+  <div class="lake-audio" role="group" aria-label="Controles de áudio">
+  <button class="lake-sound" id="lake-sound" type="button" aria-label="Trilha sonora" aria-pressed="false" aria-describedby="lake-sound-status" hidden>
+    <svg class="sound-glyph" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <defs>
+        <path id="sound-outline" d="M5.2 10.5h4l5-4.25a.8.8 0 0 1 1.32.6v14.3a.8.8 0 0 1-1.32.6l-5-4.25h-4a1.4 1.4 0 0 1-1.4-1.4v-4.2a1.4 1.4 0 0 1 1.4-1.4Z"/>
+        <clipPath id="sound-glass-clip"><use href="#sound-outline"/></clipPath>
+        <linearGradient id="sound-ice" x1="4" y1="4" x2="19" y2="24" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#a1bdcf"/><stop offset=".23" stop-color="#e5f7fa"/><stop offset=".49" stop-color="#7398b5"/><stop offset=".68" stop-color="#d9f3ff"/><stop offset="1" stop-color="#85b4ce"/>
+        </linearGradient>
+        <linearGradient id="sound-glass" x1="4" y1="5" x2="15" y2="23" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#a6d9f4" stop-opacity=".72"/><stop offset=".45" stop-color="#23506e" stop-opacity=".72"/><stop offset=".71" stop-color="#123450" stop-opacity=".78"/><stop offset="1" stop-color="#4588aa" stop-opacity=".6"/>
+        </linearGradient>
+        <linearGradient id="sound-glint"><stop stop-color="#d9f3ff" stop-opacity="0"/><stop offset=".52" stop-color="#e5f7fa" stop-opacity=".82"/><stop offset="1" stop-color="#d9f3ff" stop-opacity="0"/></linearGradient>
+      </defs>
+      <use class="sound-speaker" href="#sound-outline"/>
+      <g clip-path="url(#sound-glass-clip)"><path class="sound-glint" d="m2 12 15-8v4L2 16z" stroke="none" fill="url(#sound-glint)"/></g>
+      <path class="sound-on" d="M19 10.15a5.1 5.1 0 0 1 0 7.7m2.8-10.35a8.8 8.8 0 0 1 0 13"/>
+      <path class="sound-off" d="m19.1 11.6 4.8 4.8m0-4.8-4.8 4.8"/>
+    </svg>
+  </button>
+    <button class="lake-effects" id="lake-effects" type="button" aria-label="Som dos ícones" aria-pressed="true" hidden>
+      <img class="effects-off" src="assets/tecla-efeitos-desligado.svg" width="40" height="40" alt="">
+      <img class="effects-on" src="assets/tecla-efeitos-ligado.svg" width="40" height="40" alt="">
+    </button>
+  </div>
+  <nav class="nav-glass" aria-label="Navegação principal">
+    <a href="#inicio" aria-current="location">Início</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#habilidades">Tecnologias</a>
+    <button class="nav-more" type="button" aria-controls="nav-extra" aria-expanded="false">Mais <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <div id="nav-extra" class="nav-extra">
+      <a href="#projetos">Projetos</a><a href="#certificados">Certificados</a><a href="#contato">Contato</a>
+    </div>
+  </nav><a class="header-cta metal-surface" href="#projetos">Explorar <span aria-hidden="true">↗</span></a></header>
+<div id="lake-score" data-opening="assets/caminho-do-samurai-mix-limpo.mp3" data-samurai="assets/lago-ao-luar-mix-limpo.mp3" data-tree="assets/pinheiros-na-neblina-mix-limpo.mp3" data-hover="assets/vidro-suave-hover.wav" data-click="assets/vidro-suave-clique.wav" data-linu-tap="assets/linu-toque.wav" data-linu-seat="assets/linu-cabo.wav" hidden></div>
+<span id="lake-sound-status" class="pg-sr" aria-live="polite"></span>
+<span id="lake-effects-status" class="pg-sr" aria-live="polite"></span>
+<main id="inicio">
+<section class="section presentation lake-intro" id="apresentacao" aria-labelledby="presentation-title">
+  <div class="wrap lake-content">
+  <div class="intro portfolio-intro">
+    <div class="eyebrow"><span class="dot" aria-hidden="true"></span> PORTFÓLIO · BRUNNO AUGUSTO</div>
+    <h1 id="presentation-title" class="typed-heading" data-intro-type aria-label="Olá, sou o Brunno Augusto."><span class="tw-text" aria-hidden="true">Olá, sou o<br><strong>Brunno Augusto</strong><span class="accent">.</span></span></h1>
+    <p class="intro-degree" data-intro-type><span class="pg-sr">Estudante de Engenharia da Computação.</span><span class="tw-text" aria-hidden="true">Estudante de Engenharia da Computação.</span></p>
+    <p class="lead" data-intro-type><span class="pg-sr">Transformo o que aprendo em projetos práticos. Estou aberto a oportunidades em <strong>Engenharia de IA</strong>, <strong>Desenvolvimento Full Stack</strong> ou <strong>Cibersegurança</strong>.</span><span class="tw-text" aria-hidden="true">Transformo o que aprendo em projetos práticos. Estou aberto a oportunidades em <strong>Engenharia de IA</strong>, <strong>Desenvolvimento Full Stack</strong> ou <strong>Cibersegurança</strong>.</span></p>
+    <section class="terminal intro-terminal" aria-label="Terminal de contato">
+      <div class="terminal-bar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span>brunno@cyber-samurai</span><span>LOCAL</span></div>
+      <div class="intro-terminal-body"><p data-intro-type class="terminal-type"><span class="prompt" aria-hidden="true">$</span> <span class="pg-sr">contato</span><span class="tw-text" aria-hidden="true">contato</span></p><p data-intro-type class="terminal-type"><span class="pg-sr">Veja meus projetos no GitHub ou fale comigo pelo LinkedIn.</span><span class="tw-text" aria-hidden="true">Veja meus projetos no GitHub ou fale comigo pelo LinkedIn.</span></p></div>
+      <div class="intro-social">
+        <a class="metal-surface" href="https://github.com/Brunno-fr" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        <a class="metal-surface" href="https://www.linkedin.com/in/brunno-augusto-72611a300/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </div>
+  </div>
+  <div class="lake-scene" role="img" aria-label="À luz da lua, o samurai e o pinguim Linu pescam ao lado de uma cesta com peixes.">
+    <svg viewBox="0 0 1672 941" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" focusable="false">
+      <image id="lake-plate" href="assets/lago-abertura.webp" width="1672" height="941" />
+      <defs>
+        <!-- Máscaras fixas no plano da arte: não movem as varas, as patas nem a margem. -->
+        <filter id="lake-rig-feather" x="-15%" y="-15%" width="130%" height="130%">
+          <feGaussianBlur stdDeviation="5.3"/>
+        </filter>
+        <mask id="lake-mask-samurai-breath" maskUnits="userSpaceOnUse" x="991" y="371" width="270" height="235" style="mask-type:alpha">
+          <path filter="url(#lake-rig-feather)" fill="white" d="M1130 384Q1174 383 1204 427Q1229 462 1241 523Q1245 553 1232 574Q1211 590 1153 587Q1100 589 1064 564Q1038 535 1022 514Q1021 481 1043 451Q1065 419 1102 401Z"/>
+        </mask>
+        <mask id="lake-mask-samurai-head" maskUnits="userSpaceOnUse" x="985" y="249" width="237" height="223" style="mask-type:alpha">
+          <path filter="url(#lake-rig-feather)" fill="white" d="M1046 283Q1074 250 1110 260Q1134 262 1147 277Q1189 269 1204 309Q1221 349 1180 381Q1170 410 1142 418Q1103 426 1076 451L1039 454L1037 426L1012 417L1000 392Q996 371 1021 346L1030 316Z"/>
+        </mask>
+        <filter id="lake-hair-feather" x="-20%" y="-20%" width="140%" height="140%">
+          <feGaussianBlur stdDeviation="4.6"/>
+        </filter>
+        <mask id="lake-mask-hair-tips" maskUnits="userSpaceOnUse" x="1013" y="296" width="122" height="150" style="mask-type:alpha">
+          <path filter="url(#lake-hair-feather)" fill="white" d="M1058 309Q1078 310 1091 323L1101 338Q1110 351 1108 369Q1111 388 1093 403L1078 426L1057 431L1064 412L1047 426L1028 428L1027 410L1043 393L1026 389L1034 365L1053 348Z"/>
+        </mask>
+        <linearGradient id="lake-cast-air-ink" x1="0" y1="291" x2="0" y2="518" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#bfced5" stop-opacity=".48"/><stop offset=".45" stop-color="#bfd9e8" stop-opacity=".48"/><stop offset=".92" stop-color="#d4edf7" stop-opacity=".69"/><stop offset="1" stop-color="#d4edf7" stop-opacity=".44"/>
+        </linearGradient>
+        <linearGradient id="lake-cast-under-ink" x1="0" y1="518" x2="0" y2="580" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#9acbdc" stop-opacity=".46"/><stop offset=".38" stop-color="#8db9c9" stop-opacity=".25"/><stop offset=".84" stop-color="#a3bfc5" stop-opacity=".13"/><stop offset="1" stop-color="#869daa" stop-opacity=".03"/>
+        </linearGradient>
+        <mask id="lake-mask-linu-breath" maskUnits="userSpaceOnUse" x="1245" y="517" width="188" height="155" style="mask-type:alpha">
+          <path filter="url(#lake-rig-feather)" fill="white" d="M1288 533Q1333 531 1377 543Q1402 553 1407 585Q1407 610 1391 629Q1384 649 1334 653Q1275 648 1265 628Q1256 610 1270 574Z"/>
+        </mask>
+        <mask id="lake-mask-linu-head" maskUnits="userSpaceOnUse" x="1237" y="426" width="182" height="140" style="mask-type:alpha">
+          <path filter="url(#lake-rig-feather)" fill="white" d="M1264 458Q1293 436 1324 434Q1364 430 1387 462Q1398 476 1403 495Q1407 508 1385 522Q1366 539 1337 551Q1306 554 1271 548Q1244 536 1246 501Q1247 477 1264 458Z"/>
+        </mask>
+        <mask id="lake-canopy-left" maskUnits="userSpaceOnUse" x="970" y="12" width="302" height="151" style="mask-type:alpha">
+          <path filter="url(#lake-rig-feather)" fill="white" d="M986 69Q1011 42 1057 51Q1089 34 1139 32Q1187 23 1228 36L1246 65L1201 92L1151 116L1100 131L1056 142L998 148L983 121Z"/>
+        </mask>
+        <mask id="lake-canopy-right" maskUnits="userSpaceOnUse" x="1242" y="59" width="355" height="119" style="mask-type:alpha">
+          <path filter="url(#lake-rig-feather)" fill="white" d="M1260 111Q1298 78 1361 78Q1438 69 1510 71L1572 83L1558 107L1504 127L1443 138L1380 145L1300 160L1260 153Z"/>
+        </mask>
+        <linearGradient id="lake-leaf-tone" x2="1" y2="1">
+          <stop stop-color="#2b3c36"/><stop offset=".68" stop-color="#778473"/><stop offset="1" stop-color="#a2a38c"/>
+        </linearGradient>
+        <g id="lake-leaf-shape">
+          <path d="M-7.5 1.1Q-1.2-4.1 6.6-.7Q2.3 3.5-5.8 1.9Z" fill="url(#lake-leaf-tone)" stroke="#52655a" stroke-width=".48"/>
+          <path d="M-8 1.7Q-1.1 .8 4.5-.4" fill="none" stroke="#bfbd9e" stroke-width=".42" opacity=".64"/>
+        </g>
+        <g id="lake-needle-shape" fill="none" stroke-linecap="round">
+          <path d="M-4 4Q-1-1.2 7-4M-4 4Q2-.5 9-.5" stroke="#535f50" stroke-width="1.25"/>
+          <path d="M-3.8 3.7Q-1-1.2 5.5-3.4" stroke="#899581" stroke-width=".5"/>
+        </g>
+        <linearGradient id="lake-fish-scale" x1="0" y1="0" x2="1" y2=".26" gradientUnits="objectBoundingBox">
+          <stop stop-color="#273e50"/><stop offset=".4" stop-color="#81a8b9"/><stop offset=".58" stop-color="#d1e3e9"/><stop offset=".88" stop-color="#688da1"/><stop offset="1" stop-color="#344d63"/>
+        </linearGradient>
+        <linearGradient id="lake-line-light" x2="0" y2="1"><stop stop-color="#a7bccc" stop-opacity=".15"/><stop offset="1" stop-color="#dae7eb" stop-opacity=".78"/></linearGradient>
+      </defs>
+      <foreignObject class="lake-optical-water" x="185" y="345" width="1485" height="508" aria-hidden="true">
+        <canvas xmlns="http://www.w3.org/1999/xhtml" id="lake-water-fx" width="1485" height="508"></canvas>
+      </foreignObject>
+      <g class="lake-wind" aria-hidden="true">
+        <g mask="url(#lake-canopy-left)"><use class="lake-canopy lake-canopy-a" href="#lake-plate"/></g>
+        <g mask="url(#lake-canopy-right)"><use class="lake-canopy lake-canopy-b" href="#lake-plate"/></g>
+        <g transform="translate(1104 111)"><g class="lake-leaf" style="--dx:-124px;--dy:277px;--dur:13.4s;--delay:-5.1s;--mass:1"><use href="#lake-leaf-shape"/></g></g>
+        <g transform="translate(1068 136)"><g class="lake-leaf" style="--dx:-191px;--dy:303px;--dur:16s;--delay:-9.5s;--mass:.62"><use href="#lake-needle-shape"/></g></g>
+        <g transform="translate(1262 120)"><g class="lake-leaf" style="--dx:-89px;--dy:147px;--dur:14.9s;--delay:-3.4s;--mass:.67"><use href="#lake-needle-shape"/></g></g>
+        <g transform="translate(1480 142)"><g class="lake-leaf" style="--dx:-129px;--dy:263px;--dur:15.6s;--delay:-9.4s;--mass:.71"><use href="#lake-leaf-shape"/></g></g>
+        <g transform="translate(1534 113)"><g class="lake-leaf" style="--dx:-72px;--dy:291px;--dur:17s;--delay:-11s;--mass:.87"><use href="#lake-needle-shape"/></g></g>
+        <g transform="translate(1620 161)"><g class="lake-leaf" style="--dx:-34px;--dy:242px;--dur:13.7s;--delay:-2.8s;--mass:.83"><use href="#lake-leaf-shape"/></g></g>
+        <g transform="translate(1391 133)"><g class="lake-leaf" style="--dx:-83px;--dy:203px;--dur:14.1s;--delay:-1s;--mass:.73"><use href="#lake-leaf-shape"/></g></g>
+      </g>
+      <g class="lake-actors" aria-hidden="true">
+        <g mask="url(#lake-mask-samurai-breath)"><use class="lake-samurai-breath" href="#lake-plate"/></g>
+        <g mask="url(#lake-mask-linu-breath)"><use class="lake-linu-breath" href="#lake-plate"/></g>
+        <g mask="url(#lake-mask-samurai-head)">
+          <g class="lake-samurai-head">
+            <use href="#lake-plate"/>
+            <g mask="url(#lake-mask-hair-tips)"><use class="lake-hair-tips" href="#lake-plate"/></g>
+          </g>
+        </g>
+        <g mask="url(#lake-mask-linu-head)"><use class="lake-linu-head" href="#lake-plate"/></g>
+      </g>
+      <g class="lake-shivers">
+        <path d="M421 476q20 1 49 -.1 M487 475l18 -.5 M754 437q23 .4 44 -1 M833 436h9" style="--delay:-2.3s"/>
+        <path d="M544 535q22 0 44 1 M600 536h23 M752 583q30 1 71 -1 M796 592l13 -.2" style="--delay:-4.2s"/>
+        <path d="M422 622q31 3 69 1 M744 687q22 .2 40 -1 M589 665q25 2 65 .5 M671 666l12 -.6" style="--delay:-.5s"/>
+        <path d="M1218 407q15 -.4 34 -1 M1240 435q7 -.7 20 -.2 M1238 538q9 0 21 -.8 M1537 468h31 M1609 466h17" style="--delay:-3.3s"/>
+        <path d="M1515 568q12 -.5 26 0 M1619 573l28 1 M1532 586h20 M1630 596q17 -.3 30 0" style="--delay:-1.5s"/>
+      </g>
+      <g class="lake-samurai-cast" aria-hidden="true" fill="none" stroke-linecap="round">
+        <path class="lake-cast-under" d="M735 518Q735 530 738 543T739 565q1 7 5 6t1-5" stroke="url(#lake-cast-under-ink)" stroke-width="1.13"/>
+        <path class="lake-cast-air" d="M722 290Q723 312 726 337Q734 431 735 518" stroke="url(#lake-cast-air-ink)" stroke-width="1.32"/>
+        <path class="lake-cast-contact" d="M732.5 518q2.5-.7 5 0" stroke="#bbdeed" stroke-width="1.05" opacity=".45"/>
+        <ellipse class="lake-cast-ripple" cx="735" cy="518" rx="8.4" ry="1.9" stroke="#b4d8eb" stroke-width=".92" opacity=".23"/>
+        <ellipse class="lake-cast-ripple" cx="735" cy="518" rx="13.4" ry="3.1" stroke="#a5c9dc" stroke-width=".82" opacity=".16" style="--cast-delay:-3.2s"/>
+      </g>
+      <g class="lake-rings">
+        <ellipse cx="1594" cy="544" rx="28" ry="4.6" style="--delay:-.1s"/>
+        <ellipse cx="1594" cy="544" rx="42" ry="7.1" style="--delay:.27s"/>
+        <ellipse cx="1594" cy="544" rx="54" ry="9.1" style="--delay:.59s"/>
+      </g>
+      <path d="M1592 373 Q1597 437 1594 511" fill="none" stroke="url(#lake-line-light)" stroke-width="1.05"/>
+      <g transform="translate(1594 511)">
+        <g class="lake-fish-body">
+          <path d="M0 0C4.9 1.6 7.4 9.2 5.6 15.3L1.6 23l-3.8.3-3.5-7.5C-7.3 10-4.3 2.4 0 0Z" fill="url(#lake-fish-scale)" stroke="#89a5b4" stroke-width=".5"/>
+          <path d="M-5.5 10.1-8.8 15l4.3-.7m9.4-2.2L8 16l-3.8-.8" fill="#5a778a" opacity=".82"/>
+          <path class="lake-fish-tail" d="M-2.2 21.8Q.5 25 6 26.3L4.3 32.2l-4.8-2.8-4.6 2.7.4-5.2 2.2-3.8Z" fill="url(#lake-fish-scale)" stroke="#90aab9" stroke-width=".35"/>
+          <path d="M-2.8 10.5q2.5 1.5 5.9 0m-5.3 3.9q2.2 1.2 4.5 0m-3.1 4q.9.9 2 0" fill="none" stroke="#e0edf0" stroke-opacity=".27" stroke-width=".6"/>
+          <circle cx="1.6" cy="4.8" r="1" fill="#111e2a"/><circle cx="1.7" cy="4.4" r=".38" fill="#ebf5fa"/>
+        </g>
+        <g class="lake-spray" fill="#c4e5f2"><circle cx="-9" cy="28" r="1.25"/><circle cx="11" cy="30" r=".92"/><circle cx="6" cy="25" r=".75"/></g>
+      </g>
+    </svg>
+  </div>
+  <a class="lake-next metal-surface" href="#habilidades" aria-label="Explorar o Universo técnico">
+    <svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none">
+      <path d="M12 4.75v13.5m-5.25-5.25L12 18.25 17.25 13" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </a>
+</section>
+<section class="technical-universe" id="habilidades" aria-labelledby="technical-title">
+  <div class="technical-front">
+    <div class="painted-join" aria-hidden="true">
+      <img class="painted-join-guide" src="assets/encontro-artes.webp" width="1672" height="941" alt="">
+      <canvas class="painted-join-aligned"></canvas>
+    </div>
+    <div class="wrap technical-heading">
+      <div class="technical-kicker"><span aria-hidden="true"></span> 01 / TECNOLOGIAS</div>
+      <h2 id="technical-title">Universo técnico<span class="accent">.</span></h2>
+      <p>Explore os ícones da cena para conhecer as tecnologias que uso e estudo.</p><p class="mobile-pan-tip" id="mobile-pan-tip"><svg width="19" height="13" viewBox="0 0 19 13" fill="none" aria-hidden="true"><path d="M1.5 6.5h16m-12-4-4 4 4 4m8-8 4 4-4 4" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg>Deslize para os lados para ver todos os ícones.</p>
+    </div>
+  </div>
+  <div class="hero cinematic" id="cinematic" role="group" aria-label="Ilustração Cyber Samurai"><div class="scene-bg" aria-hidden="true"></div><div class="hero-vignette" aria-hidden="true"></div>
+<div class="art-shell"><div class="art" id="art"><img class="scene-image" src="assets/scene.webp" alt="Samurai com notebook, dragão Kali Linux e símbolos de programação em uma paisagem panorâmica." width="1672" height="941" fetchpriority="auto" draggable="false"><canvas id="living-art" aria-hidden="true"></canvas>
+<button class="hotspot" style="--x:13.2%;--y:33.5%;--w:8%;--h:11%;--delay:0.0s" data-tech="c" aria-label="Explorar C"><span class="target"></span><span class="tip">C</span></button>
+<button class="hotspot" style="--x:22.1%;--y:40.4%;--w:9%;--h:11%;--delay:-0.53s" data-tech="python" aria-label="Explorar Python"><span class="target"></span><span class="tip">Python</span></button>
+<button class="hotspot" style="--x:37.4%;--y:36.5%;--w:8%;--h:12%;--delay:-1.06s" data-tech="linux" aria-label="Explorar Linux"><span class="target"></span><span class="tip">Linux</span></button>
+<button class="hotspot" style="--x:33.6%;--y:48.0%;--w:8%;--h:10%;--delay:-1.59s" data-tech="java" aria-label="Explorar Java"><span class="target"></span><span class="tip">Java</span></button>
+<button class="hotspot" style="--x:37.1%;--y:57.3%;--w:9%;--h:10%;--delay:-2.12s" data-tech="php" aria-label="Explorar PHP"><span class="target"></span><span class="tip">PHP</span></button>
+<button class="hotspot" style="--x:9.6%;--y:49.3%;--w:8%;--h:12%;--delay:-2.6500000000000004s" data-tech="sql" aria-label="Explorar SQL"><span class="target"></span><span class="tip">SQL</span></button>
+<button class="hotspot" style="--x:8.8%;--y:62.5%;--w:9%;--h:12%;--delay:-3.18s" data-tech="sqlite" aria-label="Explorar SQLite"><span class="target"></span><span class="tip">SQLite</span></button>
+<button class="hotspot" style="--x:13.0%;--y:74.4%;--w:9%;--h:13%;--delay:0.0s" data-tech="flask" aria-label="Explorar Flask"><span class="target"></span><span class="tip">Flask</span></button>
+<button class="hotspot" style="--x:59.7%;--y:45.1%;--w:9%;--h:11%;--delay:-0.53s" data-tech="github" aria-label="Explorar GitHub"><span class="target"></span><span class="tip">GitHub</span></button>
+<button class="hotspot" style="--x:57.2%;--y:56.0%;--w:11%;--h:12%;--delay:-1.06s" data-tech="ai" aria-label="Explorar AI Engineering"><span class="target"></span><span class="tip">AI Engineering</span></button>
+<button class="hotspot" style="--x:78.0%;--y:29.4%;--w:10%;--h:11%;--delay:-1.59s" data-tech="javascript" aria-label="Explorar JavaScript"><span class="target"></span><span class="tip">JavaScript</span></button>
+<button class="hotspot" style="--x:78.6%;--y:42.0%;--w:9%;--h:11%;--delay:-2.12s" data-tech="html" aria-label="Explorar HTML5"><span class="target"></span><span class="tip">HTML5</span></button>
+<button class="hotspot" style="--x:79.4%;--y:54.3%;--w:9%;--h:11%;--delay:-2.6500000000000004s" data-tech="css" aria-label="Explorar CSS3"><span class="target"></span><span class="tip">CSS3</span></button>
+<button class="hotspot" style="--x:70.5%;--y:76.0%;--w:9%;--h:12%;--delay:-3.18s" data-tech="android" aria-label="Explorar Android"><span class="target"></span><span class="tip">Android</span></button>
+<button class="hotspot" style="--x:56.2%;--y:22.1%;--w:10%;--h:13%;--delay:0.0s" data-tech="kali" aria-label="Explorar Kali Linux"><span class="target"></span><span class="tip">Kali Linux</span></button>
+<button class="hotspot" style="--x:66.9%;--y:33.5%;--w:6%;--h:9%;--delay:-0.53s" data-tech="security" aria-label="Explorar Segurança"><span class="target"></span><span class="tip">Segurança</span></button>
+<button class="hotspot" style="--x:51.9%;--y:73.3%;--w:10%;--h:12%;--delay:-1.06s" data-tech="about" aria-label="Explorar Sobre mim"><span class="target"></span><span class="tip">Sobre mim</span></button>
+</div></div>
+<div class="seam-out" aria-hidden="true"><span class="seam-cloud"></span></div>
+<dialog id="detail" class="tech-detail" aria-labelledby="detail-title" aria-describedby="detail-text">
+ <div class="dialog-inner tech-detail-inner">
+  <button type="button" class="close" aria-label="Fechar janela"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-linecap="round" stroke-width="1.65"/></svg></button>
+  <header class="tech-detail-head">
+   <div class="dialog-symbol" id="detail-symbol" aria-hidden="true"></div>
+   <div><span class="index" id="detail-index"></span><h2 id="detail-title"></h2><span id="detail-kind" class="tech-kind"></span></div>
+  </header>
+  <p id="detail-text"></p>
+  <div class="tech-proof"><h3 id="detail-note-title"></h3><p id="detail-note"></p></div>
+  <div id="detail-tags" class="tags" aria-label="Conceitos relacionados"></div>
+  <div class="actions tech-actions"><a id="detail-link" class="btn primary metal-surface" href="#habilidades" hidden></a><button type="button" class="btn secondary close-alt">Fechar</button></div>
+ </div>
+</dialog></div>
+</section>
+
+<div class="tree-trail walk" data-tree-trail data-active="0">
+ <div class="walk-stage">
+  <div class="walk-world" aria-hidden="true">
+   <svg class="walk-grade-def" width="0" height="0" focusable="false"><defs>
+    <filter id="walk-blue-grade" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+     <feColorMatrix type="matrix" values=".94 .04 .02 0 0  .03 .88 .09 0 0  .04 .04 .92 0 0  0 0 0 1 0"/>
+     <feComponentTransfer>
+      <feFuncR type="table" tableValues="0 .074 .208 .376 .536 .684 .814 .922 1"/>
+      <feFuncG type="table" tableValues="0 .097 .237 .405 .563 .707 .838 .949 1"/>
+      <feFuncB type="table" tableValues=".008 .143 .284 .451 .611 .751 .879 .972 1"/>
+     </feComponentTransfer>
+    </filter>
+   </defs></svg>
+   <div class="walk-view" data-view="0"><img class="walk-shot" src="assets/trilha-entrada-hd.webp" width="1774" height="887" alt="" loading="lazy"></div>
+   <div class="walk-view" data-view="1"><img class="walk-shot" src="assets/trilha-galhos.webp" width="1660" height="825" alt="" loading="lazy"></div>
+   <div class="walk-view" data-view="2"><img class="walk-shot" src="assets/trilha-tronco.webp" width="1660" height="825" alt="" loading="lazy"></div>
+   <div class="walk-view" data-view="3"><img class="walk-shot" src="assets/trilha-raizes.webp" width="1660" height="825" alt="" loading="lazy"></div>
+   <div class="walk-mist"></div><div class="walk-scrim"></div>
+   <div class="seam-in" aria-hidden="true"><span class="seam-cloud"></span></div>
+  </div>
+ </div>
+ <div class="walk-map-rail">
+  <nav class="walk-map" aria-label="Mapa da travessia">
+   <div class="walk-map-art" aria-hidden="true">
+    <img src="assets/pinheiro.webp" width="1024" height="1536" alt="" loading="lazy">
+    <svg viewBox="0 0 100 150" class="walk-map-route">
+     <path class="trail-guide" d="M62 27 C64 34 58 35 61 37 C68 40 78 43 85 53 C91 63 86 73 80 76 C73 81 59 80 55 89 C52 96 60 98 63 104 C66 112 54 117 46 122" />
+     <path class="trail-progress" d="" />
+     <g class="walk-waypoints"></g>
+     <circle class="walk-map-mark" cx="62" cy="27" r="3.5"/>
+    </svg>
+   </div>
+   <div class="walk-map-detail">
+    <span class="walk-overline">SEÇÃO ATUAL</span>
+    <span class="walk-place">Além do código</span>
+    <div class="walk-map-links"><a href="#sobre" aria-label="Além do código" aria-current="location">01</a><a href="#projetos" aria-label="Projetos e estudos">02</a><a href="#certificados" aria-label="Certificados">03</a><a href="#contato" aria-label="Contato">04</a></div>
+   </div>
+  </nav>
+ </div>
+ <div class="trail-content">
+<section class="section trail-section" id="sobre" data-tree-stop="0" aria-labelledby="tree-about"><div class="section-heading"><span class="index">02 / IDENTIDADE</span><h2 id="tree-about">Além do código<span class="accent">.</span></h2><p>Uma jornada de aprendizado contínuo.</p></div><div class="about-grid"><article class="panel about-panel" data-trail-glass><div class="small-label">&lt;about_me&gt;</div><h3>Olá, eu sou <span data-name>Brunno</span>.</h3><p>Sou estudante de tecnologia com interesse em ciência da computação, desenvolvimento de software, redes de computadores e segurança da informação. Gosto de entender como as coisas funcionam, desde a lógica de um algoritmo até a comunicação entre sistemas.</p><p>Minha jornada é guiada pela disciplina e pela prática. Busco desenvolver soluções eficientes, aprofundar meus conhecimentos técnicos e evoluir a cada projeto, sempre com responsabilidade e ética.</p><div class="small-label">&lt;/about_me&gt;</div></article><aside class="panel manifesto" data-trail-glass><div class="small-label">PRINCÍPIO / 01</div><blockquote>“A disciplina de hoje constrói o conhecimento de amanhã.”</blockquote><div class="line"></div><p>Meu objetivo é crescer como profissional de tecnologia, unindo desenvolvimento, infraestrutura e segurança.</p></aside></div></section>
+<section class="section trail-section" id="projetos" data-tree-stop="1" aria-labelledby="tree-projects"><div class="section-heading"><span class="index">03 / LABORATÓRIO</span><h2 id="tree-projects">Projetos &amp; estudos<span class="accent">.</span></h2><p>Experiências práticas e ideias que fazem parte da minha formação.</p></div><h3 class="project-feature-label">Destaques</h3><div class="tree-projects project-orbits project-featured" aria-label="Projetos em destaque">
+<div class="project-node">
+  <a class="project-orbit project-desktop" href="https://github.com/Brunno-fr/youresolve-ai" target="_blank" rel="noopener noreferrer" aria-label="YouResolve AI: Abrir no GitHub ↗" aria-describedby="project-youresolve-ai-desc"><img class="project-glyph" src="assets/youresolve-original.png" width="88" height="88" alt="" loading="lazy"></a>
+  <button type="button" class="project-orbit project-touch" aria-label="Ver informações: YouResolve AI" aria-expanded="false" aria-controls="project-youresolve-ai-balloon"><img class="project-glyph" src="assets/youresolve-original.png" width="88" height="88" alt="" loading="lazy"></button>
+  <div class="project-balloon" id="project-youresolve-ai-balloon" data-trail-glass>
+    <span class="project-category">ENGENHARIA DE IA</span><strong>YouResolve AI</strong>
+    <p id="project-youresolve-ai-desc">Investigue divergências financeiras em um protótipo com dados sintéticos e assistência simulada.</p>
+    <span class="project-desktop project-hint" aria-hidden="true">Abrir no GitHub ↗</span>
+    <a class="project-touch project-action" href="https://github.com/Brunno-fr/youresolve-ai" target="_blank" rel="noopener noreferrer">Abrir no GitHub ↗</a>
+  </div>
+</div>
+<div class="project-node">
+  <a class="project-orbit project-desktop" href="https://github.com/Brunno-fr/dysonos-V2" target="_blank" rel="noopener noreferrer" aria-label="DYSONOS V2: Abrir no GitHub ↗" aria-describedby="project-dysonos-v2-desc"><img class="project-glyph" src="assets/dysonos-v2-interface.svg" width="88" height="88" alt="" loading="lazy"></a>
+  <button type="button" class="project-orbit project-touch" aria-label="Ver informações: DYSONOS V2" aria-expanded="false" aria-controls="project-dysonos-v2-balloon"><img class="project-glyph" src="assets/dysonos-v2-interface.svg" width="88" height="88" alt="" loading="lazy"></button>
+  <div class="project-balloon" id="project-dysonos-v2-balloon" data-trail-glass>
+    <span class="project-category">FULL STACK</span><strong>DYSONOS V2</strong><span class="archive-stage" data-stage="building">Em desenvolvimento</span>
+    <p id="project-dysonos-v2-desc">Explore uma topologia de rede em 3D, com API em Spring Boot e interface em React.</p>
+    <span class="project-desktop project-hint" aria-hidden="true">Abrir no GitHub ↗</span>
+    <a class="project-touch project-action" href="https://github.com/Brunno-fr/dysonos-V2" target="_blank" rel="noopener noreferrer">Abrir no GitHub ↗</a>
+  </div>
+</div>
+<div class="project-node">
+  <a class="project-orbit project-desktop" href="https://github.com/Brunno-fr/bitcoin-lab-educativo" target="_blank" rel="noopener noreferrer" aria-label="Bitcoin Lab: Abrir no GitHub ↗" aria-describedby="project-bitcoin-lab-educativo-desc"><img class="project-glyph" src="assets/bitcoin-original.svg" width="88" height="88" alt="" loading="lazy"></a>
+  <button type="button" class="project-orbit project-touch" aria-label="Ver informações: Bitcoin Lab" aria-expanded="false" aria-controls="project-bitcoin-lab-educativo-balloon"><img class="project-glyph" src="assets/bitcoin-original.svg" width="88" height="88" alt="" loading="lazy"></button>
+  <div class="project-balloon" id="project-bitcoin-lab-educativo-balloon" data-trail-glass>
+    <span class="project-category">CIBERSEGURANÇA</span><strong>Bitcoin Lab</strong>
+    <p id="project-bitcoin-lab-educativo-desc">Veja como assinaturas digitais e integridade de dados funcionam em um jogo didático.</p>
+    <span class="project-desktop project-hint" aria-hidden="true">Abrir no GitHub ↗</span>
+    <a class="project-touch project-action" href="https://github.com/Brunno-fr/bitcoin-lab-educativo" target="_blank" rel="noopener noreferrer">Abrir no GitHub ↗</a>
+  </div>
+</div>
+</div>
+<details class="trail-studies project-archive" id="mais-projetos">
+  <summary class="archive-trigger" aria-label="Mais projetos">
+    <svg class="archive-folder-glyph" viewBox="0 0 48 48" width="42" height="42" fill="none" aria-hidden="true">
+      <defs><linearGradient id="folder-metal" x1="10" y1="8" x2="39" y2="42" gradientUnits="userSpaceOnUse"><stop stop-color="#e1f9ff"/><stop offset=".47" stop-color="#a7dbee"/><stop offset="1" stop-color="#598caf"/></linearGradient><linearGradient id="folder-pane" x1="10" y1="17" x2="36" y2="41" gradientUnits="userSpaceOnUse"><stop stop-color="#315c77"/><stop offset="1" stop-color="#132c46"/></linearGradient></defs>
+      <path d="M7 36V15a3 3 0 0 1 3-3h9l5 5h14a3 3 0 0 1 3 3v3" fill="#172d44" stroke="url(#folder-metal)" stroke-width="2" stroke-linejoin="round"/>
+      <path class="archive-folder-front" d="M9 22h32a2.8 2.8 0 0 1 2.7 3.6l-3.8 12A3.2 3.2 0 0 1 37 40H10a3 3 0 0 1-3-3l-.8-12a2.8 2.8 0 0 1 2.8-3Z" fill="url(#folder-pane)" stroke="url(#folder-metal)" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M12 26h15m-6 7h8" stroke="#bce9ff" stroke-width="1.6" stroke-linecap="round"/>
+    </svg>
+    <span class="archive-folder-label" data-trail-glass aria-hidden="true">Mais projetos</span>
+  </summary>
+  <div class="archive-inner">
+    <div class="project-orbits project-secondary" aria-label="Mais projetos">
+<div class="project-node">
+  <a class="project-orbit project-desktop" href="https://github.com/Brunno-fr/arakhnex" target="_blank" rel="noopener noreferrer" aria-label="Arakhnex: Abrir no GitHub ↗" aria-describedby="archive-arakhnex-desc"><img class="project-glyph project-glyph-spider" src="assets/arakhnex-transparente.png" width="88" height="88" alt="" loading="lazy" decoding="async"></a>
+  <button type="button" class="project-orbit project-touch" aria-label="Ver informações: Arakhnex" aria-expanded="false" aria-controls="archive-arakhnex-title-balloon"><img class="project-glyph project-glyph-spider" src="assets/arakhnex-transparente.png" width="88" height="88" alt="" loading="lazy" decoding="async"></button>
+  <div class="project-balloon" id="archive-arakhnex-title-balloon" data-trail-glass>
+    <span class="project-category">CIBERSEGURANÇA</span><strong>Arakhnex</strong><span class="archive-stage" id="archive-arakhnex-stage" data-stage="building">Em desenvolvimento · 36%</span>
+    <p id="archive-arakhnex-desc">Interface visual para revisão de segurança.</p>
+    <span class="project-desktop project-hint" aria-hidden="true">Abrir no GitHub ↗</span>
+    <a class="project-touch project-action" href="https://github.com/Brunno-fr/arakhnex" target="_blank" rel="noopener noreferrer">Abrir no GitHub ↗</a>
+  </div>
+</div>
+<div class="project-node">
+  <a class="project-orbit project-desktop" href="https://github.com/Brunno-fr/ta-barato-demais" target="_blank" rel="noopener noreferrer" aria-label="Tá Barato Demais: Abrir no GitHub ↗" aria-describedby="archive-ta-barato-desc"><img class="project-glyph project-glyph-deal" src="assets/ta-barato-original.png" width="88" height="88" alt="" loading="lazy" decoding="async"></a>
+  <button type="button" class="project-orbit project-touch" aria-label="Ver informações: Tá Barato Demais" aria-expanded="false" aria-controls="archive-ta-barato-title-balloon"><img class="project-glyph project-glyph-deal" src="assets/ta-barato-original.png" width="88" height="88" alt="" loading="lazy" decoding="async"></button>
+  <div class="project-balloon" id="archive-ta-barato-title-balloon" data-trail-glass>
+    <span class="project-category">DESENVOLVIMENTO FULL STACK</span><strong>Tá Barato Demais</strong><span class="archive-stage" id="archive-ta-barato-stage" data-stage="prep">Em preparação</span>
+    <p id="archive-ta-barato-desc">Comparador de ofertas com catálogo, histórico de preços e painel administrativo.</p>
+    <span class="project-desktop project-hint" aria-hidden="true">Abrir no GitHub ↗</span>
+    <a class="project-touch project-action" href="https://github.com/Brunno-fr/ta-barato-demais" target="_blank" rel="noopener noreferrer">Abrir no GitHub ↗</a>
+  </div>
+</div>
+<div class="project-node">
+  <a class="project-orbit project-desktop" href="https://github.com/Brunno-fr/CS50X/tree/main/project" target="_blank" rel="noopener noreferrer" aria-label="DYSONOS original: Abrir no GitHub ↗" aria-describedby="archive-dysonos-desc"><img class="project-glyph" src="assets/dysonos-original.svg" width="88" height="88" alt="" loading="lazy" decoding="async"></a>
+  <button type="button" class="project-orbit project-touch" aria-label="Ver informações: DYSONOS original" aria-expanded="false" aria-controls="archive-dysonos-title-balloon"><img class="project-glyph" src="assets/dysonos-original.svg" width="88" height="88" alt="" loading="lazy" decoding="async"></button>
+  <div class="project-balloon" id="archive-dysonos-title-balloon" data-trail-glass>
+    <span class="project-category">INFRAESTRUTURA · CS50x</span><strong>DYSONOS original</strong><span class="archive-stage" id="archive-dysonos-stage" data-stage="academic">Projeto final do CS50x</span>
+    <p id="archive-dysonos-desc">Protótipo em Flask e SQLite que simula a expansão de uma rede conforme a demanda cresce.</p>
+    <span class="project-desktop project-hint" aria-hidden="true">Abrir no GitHub ↗</span>
+    <a class="project-touch project-action" href="https://github.com/Brunno-fr/CS50X/tree/main/project" target="_blank" rel="noopener noreferrer">Abrir no GitHub ↗</a>
+  </div>
+</div>
+<div class="project-node">
+  <a class="project-orbit project-desktop" href="#inicio" aria-label="Cyber Samurai: Ver a abertura ↑" aria-describedby="archive-cyber-desc"><img class="project-glyph" src="assets/selo-da-lua.png" width="88" height="88" alt="" loading="lazy" decoding="async"></a>
+  <button type="button" class="project-orbit project-touch" aria-label="Ver informações: Cyber Samurai" aria-expanded="false" aria-controls="archive-cyber-title-balloon"><img class="project-glyph" src="assets/selo-da-lua.png" width="88" height="88" alt="" loading="lazy" decoding="async"></button>
+  <div class="project-balloon" id="archive-cyber-title-balloon" data-trail-glass>
+    <span class="project-category">EXPERIÊNCIA WEB</span><strong>Cyber Samurai</strong><span class="archive-stage" id="archive-cyber-stage" data-stage="demo">Demonstração interativa</span>
+    <p id="archive-cyber-desc">O próprio portfólio: arte interativa, movimento por rolagem e o guia Linu.</p>
+    <span class="project-desktop project-hint" aria-hidden="true">Ver a abertura ↑</span>
+    <a class="project-touch project-action" href="#inicio">Ver a abertura ↑</a>
+  </div>
+</div>
+    </div>
+    <h3 class="archive-divider">Estudos práticos</h3>
+    <div class="project-orbits project-studies" aria-label="Estudos práticos">
+      <div class="project-node">
+        <button type="button" class="project-orbit project-desktop" data-tech="wan" aria-haspopup="dialog" aria-label="Abrir ficha: Laboratório WAN" aria-describedby="archive-wan-desc"><img class="project-glyph" src="assets/estudo-wan.svg" width="88" height="88" alt="" loading="lazy"></button>
+        <button type="button" class="project-orbit project-touch" aria-label="Ver informações: Laboratório WAN" aria-expanded="false" aria-controls="archive-wan-balloon"><img class="project-glyph" src="assets/estudo-wan.svg" width="88" height="88" alt="" loading="lazy"></button>
+        <div class="project-balloon" id="archive-wan-balloon" data-trail-glass>
+          <span class="project-category">REDES DE COMPUTADORES</span><strong>Laboratório WAN</strong>
+          <p id="archive-wan-desc">Topologias, endereçamento IPv4 e rotas estáticas no Cisco Packet Tracer.</p>
+          <span class="project-desktop project-hint" aria-hidden="true">Clique no símbolo para ver a ficha ↗</span>
+          <button type="button" class="project-touch project-action" data-tech="wan" aria-haspopup="dialog">Ver ficha completa ↗</button>
+        </div>
+      </div>
+      <div class="project-node">
+        <button type="button" class="project-orbit project-desktop" data-tech="algorithms" aria-haspopup="dialog" aria-label="Abrir ficha: Algoritmos e estruturas" aria-describedby="archive-algoritmos-desc"><img class="project-glyph" src="assets/estudo-algoritmos.svg" width="88" height="88" alt="" loading="lazy"></button>
+        <button type="button" class="project-orbit project-touch" aria-label="Ver informações: Algoritmos e estruturas" aria-expanded="false" aria-controls="archive-algoritmos-balloon"><img class="project-glyph" src="assets/estudo-algoritmos.svg" width="88" height="88" alt="" loading="lazy"></button>
+        <div class="project-balloon" id="archive-algoritmos-balloon" data-trail-glass>
+          <span class="project-category">FUNDAMENTOS</span><strong>Algoritmos e estruturas</strong>
+          <p id="archive-algoritmos-desc">Busca, complexidade de algoritmos, lógica e resolução de problemas.</p>
+          <span class="project-desktop project-hint" aria-hidden="true">Clique no símbolo para ver a ficha ↗</span>
+          <button type="button" class="project-touch project-action" data-tech="algorithms" aria-haspopup="dialog">Ver ficha completa ↗</button>
+        </div>
+      </div>
+    </div>
+    <div class="project-orbits archive-repos" aria-label="Repositórios">
+      <div class="project-node">
+        <a class="project-orbit project-desktop" href="https://github.com/Brunno-fr?tab=repositories" target="_blank" rel="noopener noreferrer" aria-label="Todos os repositórios no GitHub"><svg class="archive-git-glyph" viewBox="0 0 48 48" width="42" height="42" fill="none" aria-hidden="true"><path d="M21.2 5.7a4 4 0 0 1 5.6 0l15.5 15.5a4 4 0 0 1 0 5.6L26.8 42.3a4 4 0 0 1-5.6 0L5.7 26.8a4 4 0 0 1 0-5.6Z" fill="#a74434" stroke="#ffc09b" stroke-width="1.7"/><path d="m14.7 13 16.7 16.7m-9.7-9.6v13.8" stroke="#fff1dd" stroke-width="2.3" stroke-linecap="round"/><g fill="#fff1dd"><circle cx="21.7" cy="20.1" r="2.9"/><circle cx="31.4" cy="29.8" r="2.9"/><circle cx="21.7" cy="34" r="2.9"/></g></svg></a>
+        <button type="button" class="project-orbit project-touch" aria-label="Todos os repositórios no GitHub" aria-expanded="false" aria-controls="archive-repos-balloon"><svg class="archive-git-glyph" viewBox="0 0 48 48" width="42" height="42" fill="none" aria-hidden="true"><path d="M21.2 5.7a4 4 0 0 1 5.6 0l15.5 15.5a4 4 0 0 1 0 5.6L26.8 42.3a4 4 0 0 1-5.6 0L5.7 26.8a4 4 0 0 1 0-5.6Z" fill="#a74434" stroke="#ffc09b" stroke-width="1.7"/><path d="m14.7 13 16.7 16.7m-9.7-9.6v13.8" stroke="#fff1dd" stroke-width="2.3" stroke-linecap="round"/><g fill="#fff1dd"><circle cx="21.7" cy="20.1" r="2.9"/><circle cx="31.4" cy="29.8" r="2.9"/><circle cx="21.7" cy="34" r="2.9"/></g></svg></button>
+        <div class="project-balloon archive-repos-label" id="archive-repos-balloon" data-trail-glass>
+          <strong>Todos os repositórios no GitHub</strong>
+          <a class="project-touch project-action" href="https://github.com/Brunno-fr?tab=repositories" target="_blank" rel="noopener noreferrer">Abrir no GitHub ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</details></section>
+<section class="section trail-section" id="certificados" data-tree-stop="2" aria-labelledby="tree-certs">
+  <div class="section-heading"><span class="index">04 / FORMAÇÃO</span><h2 id="tree-certs">Certificados<span class="accent">.</span></h2><p>Formação complementar e credenciais.</p></div>
+  <div class="cert-collection">
+    <p class="cert-hint">Selecione uma insígnia para visualizar o certificado.</p>
+    <section class="cert-group cert-featured" aria-labelledby="cert-group-0">
+      <h3 id="cert-group-0">Formação em destaque</h3>
+      <ul><li><button class="cert-badge" type="button" aria-haspopup="dialog" data-cert-source="assets/certificados/cs50.webp" data-cert-id="cs50">
+        <span class="cert-emblem" aria-hidden="true"><svg class="cert-seal" viewBox="0 0 32 32" fill="none" focusable="false"><defs><linearGradient id="seal-metal-cs50" x1="0" y1="0" x2="28" y2="32" gradientUnits="userSpaceOnUse"><stop class="seal-gleam"/><stop offset=".5" class="seal-mid"/><stop offset="1" class="seal-deep"/></linearGradient></defs><path class="seal-sub" d="m10 21-1.1 7.2 7.1-3 7.1 3L22 21z"/><rect class="seal-main" fill="url(#seal-metal-cs50)" x="2" y="4" width="28" height="19" rx="4"/><rect class="seal-cut" x="5.5" y="7.5" width="21" height="12" rx="2"/><path class="seal-light" d="m12 10-3.2 3.4 3.2 3.4m8-6.8 3.2 3.4-3.2 3.4m-2.5-7-3 7.5"/><path class="seal-ink" d="M13 21h6"/></svg></span>
+        <span class="cert-label"><strong>CS50x: Introdução à Ciência da Computação</strong><span class="cert-issuer">HarvardX · edX</span></span>
+      <span class="cert-caret" aria-hidden="true"><svg viewBox="0 0 12 16" fill="none"><path d="m4 4 4 4-4 4" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></li></ul>
+    </section>
+    <section class="cert-group " aria-labelledby="cert-group-1">
+      <h3 id="cert-group-1">Desenvolvimento e dados</h3>
+      <ul><li><button class="cert-badge" type="button" aria-haspopup="dialog" data-cert-source="assets/certificados/oo.webp" data-cert-id="oo">
+        <span class="cert-emblem" aria-hidden="true"><svg class="cert-seal" viewBox="0 0 32 32" fill="none" focusable="false"><defs><linearGradient id="seal-metal-oo" x1="0" y1="0" x2="28" y2="32" gradientUnits="userSpaceOnUse"><stop class="seal-gleam"/><stop offset=".5" class="seal-mid"/><stop offset="1" class="seal-deep"/></linearGradient></defs><path class="seal-wire" d="M16 13v5m-9 2v-3h18v3"/><path class="seal-main" fill="url(#seal-metal-oo)" d="m16 2 6 3.5v7L16 16l-6-3.5v-7z"/><path class="seal-cut" d="m16 9 6-3.5v7L16 16z"/><path class="seal-light" d="m11 6 5 3 5-3"/><rect class="seal-main" fill="url(#seal-metal-oo)" x="2" y="20" width="10" height="10" rx="2.5"/><rect class="seal-main" fill="url(#seal-metal-oo)" x="20" y="20" width="10" height="10" rx="2.5"/><path class="seal-ink" d="M5.5 25h3m15 0h3"/></svg></span>
+        <span class="cert-label"><strong>Object-Oriented Developer</strong><span class="cert-issuer">Descomplica Faculdade Digital</span></span>
+      <span class="cert-caret" aria-hidden="true"><svg viewBox="0 0 12 16" fill="none"><path d="m4 4 4 4-4 4" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></li><li><button class="cert-badge" type="button" aria-haspopup="dialog" data-cert-source="assets/certificados/db.webp" data-cert-id="db">
+        <span class="cert-emblem" aria-hidden="true"><svg class="cert-seal" viewBox="0 0 32 32" fill="none" focusable="false"><defs><linearGradient id="seal-metal-db" x1="0" y1="0" x2="28" y2="32" gradientUnits="userSpaceOnUse"><stop class="seal-gleam"/><stop offset=".5" class="seal-mid"/><stop offset="1" class="seal-deep"/></linearGradient></defs><path class="seal-main" fill="url(#seal-metal-db)" d="M5 7h22v17c0 3-5 5.5-11 5.5S5 27 5 24z"/><ellipse class="seal-main" fill="url(#seal-metal-db)" cx="16" cy="7.3" rx="11" ry="4.8"/><path class="seal-ink" d="M6 14.3a10 4 0 0 0 20 0M6 21a10 4 0 0 0 20 0"/><path class="seal-light" d="M9 18h.1m-.1 6.7h.1"/></svg></span>
+        <span class="cert-label"><strong>DB Developer</strong><span class="cert-issuer">Descomplica Faculdade Digital</span></span>
+      <span class="cert-caret" aria-hidden="true"><svg viewBox="0 0 12 16" fill="none"><path d="m4 4 4 4-4 4" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></li><li><button class="cert-badge" type="button" aria-haspopup="dialog" data-cert-source="assets/certificados/data.webp" data-cert-id="data">
+        <span class="cert-emblem" aria-hidden="true"><svg class="cert-seal" viewBox="0 0 32 32" fill="none" focusable="false"><defs><linearGradient id="seal-metal-data" x1="0" y1="0" x2="28" y2="32" gradientUnits="userSpaceOnUse"><stop class="seal-gleam"/><stop offset=".5" class="seal-mid"/><stop offset="1" class="seal-deep"/></linearGradient></defs><path class="seal-wire" d="M16 8v5m-9 5v-5h18v5M7 24h18"/><rect class="seal-main" fill="url(#seal-metal-data)" x="11.5" y="2" width="9" height="8" rx="2"/><rect class="seal-main" fill="url(#seal-metal-data)" x="3" y="17" width="8" height="8" rx="2"/><rect class="seal-main" fill="url(#seal-metal-data)" x="12" y="23" width="8" height="7" rx="2"/><rect class="seal-main" fill="url(#seal-metal-data)" x="21" y="17" width="8" height="8" rx="2"/><path class="seal-ink" d="M15.3 6h1.4M6.3 21h1.4m16.6 0h1.4m-10.4 5.5h1.4"/></svg></span>
+        <span class="cert-label"><strong>Smart Data Structures</strong><span class="cert-issuer">Descomplica Faculdade Digital</span></span>
+      <span class="cert-caret" aria-hidden="true"><svg viewBox="0 0 12 16" fill="none"><path d="m4 4 4 4-4 4" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></li><li><button class="cert-badge" type="button" aria-haspopup="dialog" data-cert-source="assets/certificados/mobile.webp" data-cert-id="mobile">
+        <span class="cert-emblem" aria-hidden="true"><svg class="cert-seal" viewBox="0 0 32 32" fill="none" focusable="false"><defs><linearGradient id="seal-metal-mobile" x1="0" y1="0" x2="28" y2="32" gradientUnits="userSpaceOnUse"><stop class="seal-gleam"/><stop offset=".5" class="seal-mid"/><stop offset="1" class="seal-deep"/></linearGradient></defs><rect class="seal-main" fill="url(#seal-metal-mobile)" x="7" y="2" width="18" height="28" rx="5"/><rect class="seal-cut" x="10.5" y="6" width="11" height="18" rx="2"/><path class="seal-light" d="m12.8 15 2.2 2.3 4.2-4.7"/><path class="seal-ink" d="M14.7 27h2.6"/></svg></span>
+        <span class="cert-label"><strong>Mobile Developer</strong><span class="cert-issuer">Descomplica Faculdade Digital</span></span>
+      <span class="cert-caret" aria-hidden="true"><svg viewBox="0 0 12 16" fill="none"><path d="m4 4 4 4-4 4" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></li><li><button class="cert-badge" type="button" aria-haspopup="dialog" data-cert-source="assets/certificados/basics.webp" data-cert-id="basics">
+        <span class="cert-emblem" aria-hidden="true"><svg class="cert-seal" viewBox="0 0 32 32" fill="none" focusable="false"><defs><linearGradient id="seal-metal-basics" x1="0" y1="0" x2="28" y2="32" gradientUnits="userSpaceOnUse"><stop class="seal-gleam"/><stop offset=".5" class="seal-mid"/><stop offset="1" class="seal-deep"/></linearGradient></defs><rect class="seal-main" fill="url(#seal-metal-basics)" x="2" y="5" width="28" height="22" rx="5"/><rect class="seal-cut" x="4.8" y="11" width="22.4" height="13" rx="2.6"/><path class="seal-ink" d="M7 8.2h.1m3 0h.1m3 0h.1"/><path class="seal-light" d="m10.3 15 3.5 3.2-3.5 3.1m7.2-.5h5"/></svg></span>
+        <span class="cert-label"><strong>Programming Basics</strong><span class="cert-issuer">Descomplica Faculdade Digital</span></span>
+      <span class="cert-caret" aria-hidden="true"><svg viewBox="0 0 12 16" fill="none"><path d="m4 4 4 4-4 4" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></li></ul>
+    </section>
+    <section class="cert-group " aria-labelledby="cert-group-2">
+      <h3 id="cert-group-2">Infraestrutura e redes</h3>
+      <ul><li><button class="cert-badge" type="button" aria-haspopup="dialog" data-cert-source="assets/certificados/cloud.webp" data-cert-id="cloud">
+        <span class="cert-emblem" aria-hidden="true"><svg class="cert-seal" viewBox="0 0 32 32" fill="none" focusable="false"><defs><linearGradient id="seal-metal-cloud" x1="0" y1="0" x2="28" y2="32" gradientUnits="userSpaceOnUse"><stop class="seal-gleam"/><stop offset=".5" class="seal-mid"/><stop offset="1" class="seal-deep"/></linearGradient></defs><path class="seal-main" fill="url(#seal-metal-cloud)" d="M7.5 20.8a5.2 5.2 0 0 1-.8-10.4A8 8 0 0 1 22 9.5a5.8 5.8 0 0 1 2 11.3z"/><path class="seal-wire" d="M16 20v3.7"/><rect class="seal-sub" x="8" y="23" width="16" height="6.5" rx="2.5"/><path class="seal-ink" d="M11.6 26.2h.1m4 0h4.7"/><path class="seal-light" d="M9 13a5 5 0 0 1 4-4"/></svg></span>
+        <span class="cert-label"><strong>Cloud Computing</strong><span class="cert-issuer">Descomplica Faculdade Digital</span></span>
+      <span class="cert-caret" aria-hidden="true"><svg viewBox="0 0 12 16" fill="none"><path d="m4 4 4 4-4 4" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></li><li><button class="cert-badge" type="button" aria-haspopup="dialog" data-cert-source="assets/certificados/redes.webp" data-cert-id="redes">
+        <span class="cert-emblem" aria-hidden="true"><svg class="cert-seal" viewBox="0 0 32 32" fill="none" focusable="false"><defs><linearGradient id="seal-metal-redes" x1="0" y1="0" x2="28" y2="32" gradientUnits="userSpaceOnUse"><stop class="seal-gleam"/><stop offset=".5" class="seal-mid"/><stop offset="1" class="seal-deep"/></linearGradient></defs><circle class="seal-main" fill="url(#seal-metal-redes)" cx="16" cy="16" r="13"/><ellipse class="seal-ink" cx="16" cy="16" rx="6.4" ry="12.3"/><path class="seal-ink" d="M4 20h24M4 12h24M16 4v24"/><path class="seal-light" d="M6.2 11a11 11 0 0 1 6.4-5.5"/><circle class="seal-dot" cx="23" cy="12" r="2.2"/></svg></span>
+        <span class="cert-label"><strong>Redes Globais</strong><span class="cert-issuer">Descomplica Faculdade Digital</span></span>
+      <span class="cert-caret" aria-hidden="true"><svg viewBox="0 0 12 16" fill="none"><path d="m4 4 4 4-4 4" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></li><li><button class="cert-badge" type="button" aria-haspopup="dialog" data-cert-source="assets/certificados/global.webp" data-cert-id="global">
+        <span class="cert-emblem" aria-hidden="true"><svg class="cert-seal" viewBox="0 0 32 32" fill="none" focusable="false"><defs><linearGradient id="seal-metal-global" x1="0" y1="0" x2="28" y2="32" gradientUnits="userSpaceOnUse"><stop class="seal-gleam"/><stop offset=".5" class="seal-mid"/><stop offset="1" class="seal-deep"/></linearGradient></defs><circle class="seal-sub" cx="16" cy="16" r="12.5"/><path class="seal-light" d="m9 7 15 4-7 14L6 20 9 7l8 18M6 20l18-9"/><g class="seal-dot"><circle cx="9" cy="7" r="2.6"/><circle cx="24" cy="11" r="2.6"/><circle cx="17" cy="25" r="2.6"/><circle cx="6" cy="20" r="2.6"/></g></svg></span>
+        <span class="cert-label"><strong>Global Network</strong><span class="cert-issuer">Descomplica Faculdade Digital</span></span>
+      <span class="cert-caret" aria-hidden="true"><svg viewBox="0 0 12 16" fill="none"><path d="m4 4 4 4-4 4" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></li><li><button class="cert-badge" type="button" aria-haspopup="dialog" data-cert-source="assets/certificados/iot.webp" data-cert-id="iot">
+        <span class="cert-emblem" aria-hidden="true"><svg class="cert-seal" viewBox="0 0 32 32" fill="none" focusable="false"><defs><linearGradient id="seal-metal-iot" x1="0" y1="0" x2="28" y2="32" gradientUnits="userSpaceOnUse"><stop class="seal-gleam"/><stop offset=".5" class="seal-mid"/><stop offset="1" class="seal-deep"/></linearGradient></defs><path class="seal-wire" d="M5 12a14 14 0 0 1 22 0M9 14a9 9 0 0 1 14 0"/><path class="seal-wire" d="M7 19H3m4 5H3m22-5h4m-4 5h4m-16 3v3m6-3v3"/><rect class="seal-main" fill="url(#seal-metal-iot)" x="7" y="15.5" width="18" height="12" rx="4"/><circle class="seal-cut" cx="16" cy="21.5" r="3.3"/><circle class="seal-dot" cx="16" cy="21.5" r="1.25"/></svg></span>
+        <span class="cert-label"><strong>Internet das Coisas</strong><span class="cert-issuer">Descomplica Faculdade Digital</span></span>
+      <span class="cert-caret" aria-hidden="true"><svg viewBox="0 0 12 16" fill="none"><path d="m4 4 4 4-4 4" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></li></ul>
+    </section>
+    <section class="cert-group " aria-labelledby="cert-group-3">
+      <h3 id="cert-group-3">IA e experiência do usuário</h3>
+      <ul><li><button class="cert-badge" type="button" aria-haspopup="dialog" data-cert-source="assets/certificados/ia.webp" data-cert-id="ia">
+        <span class="cert-emblem" aria-hidden="true"><svg class="cert-seal" viewBox="0 0 32 32" fill="none" focusable="false"><defs><linearGradient id="seal-metal-ia" x1="0" y1="0" x2="28" y2="32" gradientUnits="userSpaceOnUse"><stop class="seal-gleam"/><stop offset=".5" class="seal-mid"/><stop offset="1" class="seal-deep"/></linearGradient></defs><path class="seal-wire" d="M10 4v4m6-4v4m6-4v4M10 24v4m6-4v4m6-4v4M4 10h4m-4 6h4m-4 6h4m16-12h4m-4 6h4m-4 6h4"/><rect class="seal-main" fill="url(#seal-metal-ia)" x="7" y="7" width="18" height="18" rx="4"/><path class="seal-ink" d="m11 20 3-8 3 8m-5-2.5h4m4-5.5v8"/><path class="seal-dot" d="m26 1 1.4 3.4L31 6l-3.6 1.4L26 11l-1.4-3.6L21 6l3.6-1.6z"/></svg></span>
+        <span class="cert-label"><strong>Ferramentas e Aplicações da Inteligência Artificial</strong><span class="cert-issuer">Descomplica Faculdade Digital</span></span>
+      <span class="cert-caret" aria-hidden="true"><svg viewBox="0 0 12 16" fill="none"><path d="m4 4 4 4-4 4" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></li><li><button class="cert-badge" type="button" aria-haspopup="dialog" data-cert-source="assets/certificados/ux.webp" data-cert-id="ux">
+        <span class="cert-emblem" aria-hidden="true"><svg class="cert-seal" viewBox="0 0 32 32" fill="none" focusable="false"><defs><linearGradient id="seal-metal-ux" x1="0" y1="0" x2="28" y2="32" gradientUnits="userSpaceOnUse"><stop class="seal-gleam"/><stop offset=".5" class="seal-mid"/><stop offset="1" class="seal-deep"/></linearGradient></defs><rect class="seal-main" fill="url(#seal-metal-ux)" x="2" y="4" width="28" height="21" rx="4"/><rect class="seal-cut" x="5" y="10" width="22" height="12" rx="1.8"/><path class="seal-ink" d="M6.5 7h.1m3 0h.1m3 0h.1"/><rect class="seal-sub" x="7" y="12" width="7" height="7" rx="1.5"/><path class="seal-light" d="M17 13h5m-5 4h3"/><path class="seal-dot" d="m20 17 9 4-4 2-1.6 5.2z"/></svg></span>
+        <span class="cert-label"><strong>User Experience</strong><span class="cert-issuer">Descomplica Faculdade Digital</span></span>
+      <span class="cert-caret" aria-hidden="true"><svg viewBox="0 0 12 16" fill="none"><path d="m4 4 4 4-4 4" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></li></ul>
+    </section>
+    <section class="cert-group " aria-labelledby="cert-group-4">
+      <h3 id="cert-group-4">Negócios</h3>
+      <ul><li><button class="cert-badge" type="button" aria-haspopup="dialog" data-cert-source="assets/certificados/empreender.webp" data-cert-id="empreender">
+        <span class="cert-emblem" aria-hidden="true"><svg class="cert-seal" viewBox="0 0 32 32" fill="none" focusable="false"><defs><linearGradient id="seal-metal-empreender" x1="0" y1="0" x2="28" y2="32" gradientUnits="userSpaceOnUse"><stop class="seal-gleam"/><stop offset=".5" class="seal-mid"/><stop offset="1" class="seal-deep"/></linearGradient></defs><path class="seal-wire" d="M3 29h25"/><path class="seal-sub" d="M5 22h5v6H5zm8-4h5v10h-5zm8-6h5v16h-5z"/><path class="seal-light" d="m5 17 7-6 4 1 9-8m-5 0h5v5"/><path class="seal-dot" d="m27 1 1 2.5L31 5l-3 1-1 3-1-3-3-1 3-1.5z"/></svg></span>
+        <span class="cert-label"><strong>Empreendedorismo</strong><span class="cert-issuer">Descomplica Faculdade Digital</span></span>
+      <span class="cert-caret" aria-hidden="true"><svg viewBox="0 0 12 16" fill="none"><path d="m4 4 4 4-4 4" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></li><li><button class="cert-badge" type="button" aria-haspopup="dialog" data-cert-source="assets/certificados/estrategia.webp" data-cert-id="estrategia">
+        <span class="cert-emblem" aria-hidden="true"><svg class="cert-seal" viewBox="0 0 32 32" fill="none" focusable="false"><defs><linearGradient id="seal-metal-estrategia" x1="0" y1="0" x2="28" y2="32" gradientUnits="userSpaceOnUse"><stop class="seal-gleam"/><stop offset=".5" class="seal-mid"/><stop offset="1" class="seal-deep"/></linearGradient></defs><circle class="seal-main" fill="url(#seal-metal-estrategia)" cx="14" cy="18" r="12"/><circle class="seal-cut" cx="14" cy="18" r="8.2"/><circle class="seal-sub" cx="14" cy="18" r="4.7"/><path class="seal-light" d="m14 18 11-11"/><path class="seal-dot" d="m25 2 .6 4.4L30 7l-4 4-4.4-.6L21 6z"/></svg></span>
+        <span class="cert-label"><strong>Estratégia de Negócios</strong><span class="cert-issuer">Fundação Bradesco · Escola Virtual</span></span>
+      <span class="cert-caret" aria-hidden="true"><svg viewBox="0 0 12 16" fill="none"><path d="m4 4 4 4-4 4" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></li></ul>
+    </section>
+  </div>
+  <noscript><p>Ative o JavaScript para abrir os certificados aqui.</p></noscript>
+</section>
+<section class="section trail-section" id="contato" data-tree-stop="3" aria-labelledby="tree-contact">
+  <div class="contact panel closing-contact" data-trail-glass>
+    <header class="closing-intro"><span class="index">05 / CONEXÃO</span>
+      <h2 id="tree-contact">Vamos construir algo juntos<span class="accent">?</span></h2>
+      <p>Busco minha primeira oportunidade em Engenharia de IA, Desenvolvimento Full Stack ou Cibersegurança. Também estou aberto a colaborar em projetos.</p>
+    </header>
+    <div class="closing-actions">
+      <div class="closing-group">
+        <h3>Onde me encontrar</h3>
+        <div class="cv-actions">
+          <a class="cv-download metal-surface" href="https://github.com/Brunno-fr" target="_blank" rel="noopener noreferrer">GitHub <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a class="cv-download metal-surface" href="https://www.linkedin.com/in/brunno-augusto-72611a300/" target="_blank" rel="noopener noreferrer">LinkedIn <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+      <div class="closing-group" id="curriculo" aria-labelledby="cv-title">
+        <h3 id="cv-title">Currículo</h3>
+        <div class="cv-actions">
+          <a class="cv-download metal-surface" href="https://brunnoalr.pages.dev/#contato" target="_blank" rel="noopener noreferrer" aria-label="Ver opção de currículo no site oficial"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg><span>Português</span><small aria-hidden="true">Site</small></a>
+          <a class="cv-download metal-surface" href="https://brunnoalr.pages.dev/#contato" target="_blank" rel="noopener noreferrer" aria-label="Ver opção de currículo no site oficial" lang="en"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg><span>English</span><small aria-hidden="true">Site</small></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer class="trail-footer" role="contentinfo" aria-label="Rodapé do portfólio">
+    <div class="trail-email">
+      <div class="trail-email-actions">
+        <div class="trail-email-address">
+          <span class="trail-email-label">E-mail de contato</span>
+          <a id="contact-email" href="mailto:contato@example.invalid">contato@example.invalid</a>
+        </div>
+        <button class="trail-copy metal-surface" type="button" id="copy-contact-email" aria-label="Copiar e-mail" title="Copiar e-mail" hidden><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg></button>
+      </div>
+      <span id="email-copy-status" role="status"></span>
+    </div>
+    <a class="trail-top metal-surface" href="#topo">Voltar ao topo <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></a>
+    <p class="trail-credit">© 2026 <strong>BrunnoALR</strong>. Todos os direitos reservados.</p>
+  </footer>
+</section>
+ </div>
+</div>
+</main>
+
+<aside class="pg-widget" aria-label="Guia do portfólio" hidden>
+ <button type="button" id="pg-launch" class="pg-launch" aria-label="Abrir chat do portfólio com Linu" aria-expanded="false" aria-controls="pg-chat">
+  <span class="pg-stage" aria-hidden="true">
+   <span class="pg-character"><img class="pg-body" src="assets/pinguim.webp" alt="" width="128" height="128" draggable="false">
+   <span class="pg-head"><img src="assets/pinguim.webp" alt="" width="128" height="128" draggable="false">
+     <svg class="pg-lids" viewBox="0 0 1254 1254"><defs><linearGradient id="pg-lid-fur" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#d2c4b5"/><stop offset="1" stop-color="#b7a998"/></linearGradient></defs>
+       <path fill="url(#pg-lid-fur)" d="M477 352Q464 324 482 303Q504 282 529 300Q549 312 550 336Q532 354 502 361Q483 365 477 352Z"/><path fill="url(#pg-lid-fur)" d="M714 274Q705 260 704 239Q701 213 719 206Q737 201 752 221Q766 240 768 260Q755 276 729 279Q720 280 714 274Z"/><path d="M478 355Q503 367 548 338M715 275Q735 285 767 262" fill="none" stroke="#3d312a" stroke-width="5" stroke-linecap="round"/>
+     </svg>
+   </span>
+   </span>
+   <svg class="pg-dock" viewBox="0 0 500 500" focusable="false">
+    <defs>
+     <clipPath id="pg-connector-crop"><path d="M354 50H475V188H344V158L353 122Z"/></clipPath>
+     <linearGradient id="pg-socket-metal" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#6187a2"/><stop offset=".45" stop-color="#213e56"/><stop offset="1" stop-color="#14283a"/></linearGradient>
+    </defs>
+    <g class="pg-jack" transform="translate(443 49) rotate(25)">
+     <rect x="-43" y="-53" width="86" height="66" rx="12" fill="url(#pg-socket-metal)" stroke="#8ab0c5" stroke-width="3"/>
+     <path d="M-33 -45H23M-36 -40v19" fill="none" stroke="#afd7e9" stroke-opacity=".42" stroke-width="3" stroke-linecap="round"/>
+     <path d="M-27 -12H27V6H-27ZM-10 6h20v5h-20Z" fill="#051523" stroke="#97b8c9" stroke-width="2.8"/>
+     <path d="M-17 -10v5m7-5v5m7-5v5m7-5v5m7-5v5m7-5v5" stroke="#c0a569" stroke-width="2.7" stroke-linecap="round"/>
+     <circle cx="24" cy="-35" r="12" class="pg-led-halo" fill="#58f7a4"/>
+     <circle cx="24" cy="-35" r="5.8" class="pg-jack-led" fill="#7d9cac"/>
+    </g>
+    <g class="pg-flex-cable">
+     <path class="pg-lead" fill="none" stroke="#042945" stroke-width="21" stroke-linecap="round"/>
+     <path class="pg-lead" fill="none" stroke="#087ebc" stroke-width="16" stroke-linecap="round"/>
+     <path class="pg-lead" fill="none" stroke="#49bcfa" stroke-opacity=".57" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <g class="pg-free-connector"><image href="assets/pinguim.webp" width="500" height="500" clip-path="url(#pg-connector-crop)"/></g>
+    <path class="pg-seat-line" transform="translate(443 49) rotate(25)" d="M-27 2h54m-54 0v5m54-5v5" fill="none" stroke="#b6d8ea" stroke-opacity=".66" stroke-width="2.5" stroke-linecap="round"/>
+   </svg>
+  </span><span class="pg-launch-label"><span class="pg-label-idle">Fale com o Linu</span><span class="pg-label-link">Conectando…</span></span>
+ </button>
+ <section id="pg-chat" class="pg-chat" aria-labelledby="pg-title" hidden>
+  <svg class="pg-optics-defs" aria-hidden="true" focusable="false" width="0" height="0">
+   <defs><filter id="pg-refraction" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" x="0" y="0" width="1" height="1">
+    <feImage id="pg-optics-map" x="0" y="0" width="1" height="1" preserveAspectRatio="none" result="normals"/>
+    <feDisplacementMap in="SourceGraphic" in2="normals" scale="64" xChannelSelector="R" yChannelSelector="G"/>
+   </filter></defs>
+  </svg>
+  <header class="pg-bar">
+   <div class="pg-seat" aria-hidden="true">
+    <span class="pg-seat-light"></span>
+    <span class="pg-seat-figure">
+     <img class="pg-seat-base" src="assets/linu-sentado.webp" width="640" height="640" alt="" draggable="false">
+     <img class="pg-seat-soles" src="assets/linu-solas.webp" width="640" height="640" alt="" draggable="false">
+     <span class="pg-seat-flipper pg-seat-flipper-left"><img src="assets/linu-sentado.webp" width="640" height="640" alt="" draggable="false"></span>
+     <span class="pg-seat-flipper pg-seat-flipper-right"><img src="assets/linu-sentado.webp" width="640" height="640" alt="" draggable="false"></span>
+     <svg class="pg-seat-keys" viewBox="0 0 640 640"><path d="M264 429q8 1 13-.5m-9 8q9 .8 15-.6m-4 8q9-.1 15-1m-1-11 8-.8" stroke="#9bedff" stroke-width="3.4" stroke-linecap="round" fill="none"/></svg>
+     <span class="pg-seat-face">
+      <img src="assets/linu-sentado.webp" width="640" height="640" alt="" draggable="false">
+      <svg viewBox="0 0 640 640" class="pg-seat-details">
+       <defs><linearGradient id="pg-seat-lids-fur" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#dbcdbf"/><stop offset="1" stop-color="#bcae9f"/></linearGradient><linearGradient id="pg-seat-beak-jaw" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#111924"/><stop offset=".7" stop-color="#34465a"/><stop offset="1" stop-color="#202c39"/></linearGradient></defs>
+       <g class="pg-seat-blink">
+        <path fill="url(#pg-seat-lids-fur)" d="M263 191Q270 173 287 174Q307 174 310 190Q311 209 298 212Q278 218 266 210Q259 204 263 191ZM392 159Q394 145 403 142Q416 143 419 158Q422 176 410 183Q399 188 394 177Z"/>
+        <path d="M265 200q18 14 41-2m89-35q8 8 22-4" fill="none" stroke="#493a33" stroke-width="3.2" stroke-linecap="round"/>
+       </g>
+       <g class="pg-seat-mouth">
+        <path d="M325 216Q348 220 376 217Q387 216 397 204Q391 214 388 225Q385 238 376 241Q363 244 350 232Z" fill="url(#pg-seat-beak-jaw)"/>
+        <path d="M330 218Q360 225 380 217Q387 214 394 208" fill="none" stroke="#12131b" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M350 229q20 14 33-6" fill="none" stroke="#657789" stroke-opacity=".45" stroke-width="1.6" stroke-linecap="round"/>
+       </g>
+      </svg>
+     </span>
+    </span>
+   </div>
+   <div class="pg-identity">
+    <span class="pg-console-label" aria-hidden="true">LINU / CONSOLE</span>
+    <h2 id="pg-title">Linu · Guia do portfólio</h2>
+    <p id="pg-mode">Respostas rápidas · sem IA nesta prévia</p>
+    <span class="pg-avatar-status" aria-hidden="true"><i></i><span id="pg-avatar-status-text">Pronto para conversar</span></span>
+   </div>
+   <button type="button" id="pg-close" aria-label="Fechar chat">×</button>
+  </header>
+  <div id="pg-log" class="pg-log" role="log" aria-label="Mensagens" aria-live="polite" tabindex="0"></div>
+  <div class="pg-prompts" aria-label="Sugestões"><button type="button" data-guide="projects">Ver projetos</button><button type="button" data-guide="certs">Ver certificados</button><button type="button" data-guide="cv">Baixar currículo</button></div>
+  <form id="pg-form" class="pg-form"><label for="pg-input" class="pg-sr">Pergunta sobre o portfólio</label><input id="pg-input" maxlength="320" placeholder="Pergunte sobre o Brunno…" autocomplete="off" required><button type="submit" class="pg-send metal-surface"><span class="pg-send-label">Enviar <svg aria-hidden="true" viewBox="0 0 16 16" width="13" height="13" fill="none"><path d="M14 2 2 7l5 2 2 5 5-12ZM7 9l7-7" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></form>
+ </section>
+</aside>
+
+<noscript><p class="wrap">Ative o JavaScript para explorar os símbolos e conversar com o Linu.</p></noscript><dialog class="cert-viewer" id="cert-viewer" aria-labelledby="cert-viewer-title">
+  <header class="cert-viewer-head">
+    <div><p id="cert-viewer-issuer"></p><h2 id="cert-viewer-title"></h2></div>
+    <form method="dialog"><button type="submit" class="cert-control cert-close" aria-label="Fechar" title="Fechar" autofocus><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path class="cert-close-rim" d="M12 2.5 21.5 12 12 21.5 2.5 12Z"/><path class="cert-close-mark" d="m8 8 8 8m0-8-8 8"/></svg></button></form>
+  </header>
+  <div class="cert-viewer-tools">
+    <button type="button" class="cert-control" id="cert-zoom" aria-controls="cert-paper" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18"><circle cx="8.5" cy="8.5" r="5"/><path d="m12.2 12.2 4.2 4.2M6.5 8.5h4"/><path class="cert-zoom-plus" d="M8.5 6.5v4"/></svg><span id="cert-zoom-label">Ampliar</span></button>
+    <a class="cert-control cert-verify" id="cert-edx" href="https://www.edx.org/" target="_blank" rel="noopener noreferrer" hidden>Verificar no edX <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4m-6 0h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
+  <p class="cert-privacy" id="cert-privacy" hidden>Dados de acesso foram ocultados nesta prévia.</p>
+  <div class="cert-frame" id="cert-frame">
+    <canvas id="cert-frame-art" aria-hidden="true"></canvas>
+  <div class="cert-paper" id="cert-paper" tabindex="0" role="region" aria-label="Imagem do certificado"><img id="cert-doc" alt="" draggable="false" decoding="async" hidden><p id="cert-status" role="status" hidden></p></div>
+  </div>
+</dialog>
+</body></html>

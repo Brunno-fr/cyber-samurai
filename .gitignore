@@ -1,0 +1,17 @@
+/output/
+/.wrangler/
+/node_modules/
+/__pycache__/
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*preview-auth*
+*.pem
+*.key
+*.zip
+.DS_Store
+# Currículos pessoais e certificados de produção só no ambiente de publicação.
+*.pdf
+!/src/assets/curriculos/BrunnoALR-Curriculo-PT-BR.pdf
+!/src/assets/curriculos/BrunnoALR-Resume-EN.pdf
