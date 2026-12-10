@@ -1,0 +1,63 @@
+.pg-widget{--pg-bg:#0e1e2b;--pg-stroke:#34566b;--pg-hi:#93e9ff;position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:18;color:#ebf7ff;font:500 14px/1.4 system-ui,sans-serif}
+.pg-widget[hidden],.pg-chat[hidden]{display:none}
+.pg-launch{border:0;background:none;padding:0;width:128px;display:grid;justify-items:center;gap:0;color:inherit;cursor:pointer;position:relative;isolation:isolate}
+.pg-launch:focus-visible,.pg-chat button:focus-visible,.pg-chat input:focus-visible,.pg-chat a:focus-visible,.pg-log:focus-visible{outline:2px solid var(--pg-hi);outline-offset:3px}
+.pg-stage{width:128px;height:128px;display:block;position:relative;pointer-events:none;filter:drop-shadow(0 7px 6px #020b12a8)}
+.pg-stage img,.pg-head,.pg-lids{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.pg-body{clip-path:inset(33% 0 0)}
+.pg-head{clip-path:polygon(0 0,100% 0,100% 46%,71% 34%,0 46%);mask-image:linear-gradient(to bottom,#000 0 33%,#000 38%,transparent 47%);transform-origin:53% 39%;animation:pg-head 7.6s ease-in-out -.5s infinite}
+/* The connector stays pinned to the body; the head motion affects only the head. */
+.pg-head img{clip-path:polygon(0 0,71.7% 0,71.7% 35%,64% 43%,0 47%)}
+.pg-lids{opacity:0;animation:pg-blink 7.4s linear infinite}
+.pg-launch-label{background:#0f2332;border:1px solid var(--pg-stroke);border-radius:100px;padding:5px 10px;letter-spacing:.01em;font-size:11px;font-weight:750;white-space:nowrap;margin-top:-3px;box-shadow:0 3px 16px #0008}
+.pg-launch:hover .pg-launch-label{border-color:var(--pg-hi);color:var(--pg-hi)}
+.pg-widget[data-state=open] .pg-launch{display:none}
+.pg-chat{width:min(365px,calc(100vw - 32px));max-height:min(550px,calc(100dvh - 28px));display:flex;flex-direction:column;border:1px solid var(--pg-stroke);border-radius:19px;overflow:hidden;background:var(--pg-bg);box-shadow:0 16px 60px #020910cb;color:#ebf7ff;animation:pg-open 220ms ease-out both}
+.pg-bar{display:flex;align-items:center;gap:10px;padding:11px 13px;border-bottom:1px solid var(--pg-stroke);background:#122837}
+.pg-bar img{object-fit:contain;flex:none}.pg-bar div{flex:1}.pg-bar h2,.pg-bar p{margin:0}.pg-bar h2{font-size:16px}.pg-bar p{font-size:11px;color:#b4cddd;margin-top:2px}
+.pg-chat button{cursor:pointer;color:inherit}.pg-bar button{border:1px solid var(--pg-stroke);background:#172f40;border-radius:9px;width:36px;height:36px;font-size:23px;line-height:1}
+.pg-log{padding:14px;overflow:auto;overscroll-behavior:contain;min-height:0;height:min(260px,36dvh);display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.pg-msg{max-width:92%;padding:9px 11px;border-radius:11px 11px 11px 2px;background:#1a3344;overflow-wrap:anywhere;white-space:pre-line}
+.pg-msg[data-side=user]{align-self:flex-end;background:#1c4355;border-radius:11px 11px 2px 11px}.pg-msg a{display:block;color:var(--pg-hi);text-decoration:underline;margin-top:5px}
+.pg-prompts{padding:4px 10px 9px;display:flex;gap:5px;flex-wrap:wrap}
+.pg-prompts button{font-size:11px;font-weight:650;background:#102632;border:1px solid #3e6072;border-radius:99px;padding:5px 8px}.pg-prompts button:hover{border-color:var(--pg-hi)}
+.pg-form{display:flex;padding:9px;gap:6px;border-top:1px solid var(--pg-stroke);background:#122837}.pg-form input,.pg-form button{min-height:40px;border-radius:8px;font:inherit}
+.pg-form input{min-width:0;flex:1;padding:0 9px;border:1px solid #547586;color:white;background:#091a25}.pg-form input::placeholder{color:#a6bfce}.pg-form button{font-weight:800;background:var(--pg-hi);color:#0e2433;border:0;padding:0 10px}.pg-form button:disabled{opacity:.6}
+.pg-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+/* Pequena inclinação a partir do pescoço, com pausas entre os gestos. */
+@keyframes pg-head{
+ 0%,7%,47%,94%,100%{transform:translate(0,0) rotate(0)}
+ 24%{transform:translate(-.65%,-.28%) rotate(-3.15deg)}
+ 31%{transform:translate(-.52%,-.21%) rotate(-2.8deg)}
+ 67%{transform:translate(.66%,.28%) rotate(2.6deg)}
+ 77%{transform:translate(.51%,.36%) rotate(2.18deg)}
+}
+@keyframes pg-blink{0%,29%,32%,76%,79%,100%{opacity:0}30%,31%,77%,78%{opacity:1}}
+@keyframes pg-open{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:600px){.pg-widget{right:max(12px,env(safe-area-inset-right));bottom:max(10px,env(safe-area-inset-bottom))}.pg-launch,.pg-stage{width:96px}.pg-stage{height:96px}.pg-launch-label{font-size:10px}.pg-chat{width:min(365px,calc(100vw - 24px))}.pg-form input{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.pg-widget *{animation:none!important}}
+.pg-body{clip-path:polygon(72.3% 0,100% 0,100% 100%,0 100%,0 39%,67% 39%,72.3% 33%)}
+.pg-head{clip-path:none}
+.pg-head img{clip-path:polygon(0 0,73% 0,73% 28%,71% 33%,68% 39%,66% 45%,0 47%)}
+
+
+/* O apoio das sandálias não desliza: o tronco se expande a partir da base. */
+.pg-character{position:absolute;inset:0;transform-origin:51% 95%;animation:pg-breath 4.8s cubic-bezier(.41,.06,.42,1) infinite}
+@keyframes pg-breath{
+ 0%,100%{transform:scale(1,1)}
+ 38%{transform:scale(1.008,1.018)}
+ 51%{transform:scale(1.007,1.016)}
+}
+.pg-dock{display:none;position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.pg-dock .pg-jack,.pg-dock .pg-seat-line,.pg-led-halo{opacity:0}
+.pg-label-link{display:none}
+.pg-widget[data-state=connecting][data-dock] .pg-dock{display:block}
+.pg-widget[data-state=connecting][data-dock] .pg-character,.pg-widget[data-state=connecting][data-dock] .pg-head{animation:none;transform:none}
+.pg-widget[data-state=connecting][data-dock] .pg-body{clip-path:polygon(68.8% 37.6%,100% 37.6%,100% 100%,0 100%,0 39%,67% 39%)}
+.pg-widget[data-state=connecting][data-dock] .pg-head img{clip-path:polygon(0 0,70.6% 0,70.6% 35%,68.8% 37.6%,67% 40%,66% 45%,0 47%)}
+.pg-widget[data-state=connecting] .pg-label-idle{display:none}
+.pg-widget[data-state=connecting] .pg-label-link{display:inline}
+.pg-widget[data-dock=seated] .pg-jack-led{fill:#85f8ba}
+.pg-widget[data-dock=seated] .pg-led-halo{opacity:.29}
+.pg-widget[data-dock=seated] .pg-seat-line{opacity:1}
+@media(prefers-reduced-motion:reduce){.pg-character{transform:none}}
