@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" fill="none">
+<defs>
+ <radialGradient id="sphere" cx="36%" cy="32%" r="74%"><stop stop-color="#113966"/><stop offset=".57" stop-color="#06142e"/><stop offset="1" stop-color="#09091e"/></radialGradient>
+ <linearGradient id="rim" x1="22" y1="15" x2="79" y2="82" gradientUnits="userSpaceOnUse"><stop stop-color="#21dfff"/><stop offset=".52" stop-color="#247bd1"/><stop offset="1" stop-color="#a756ff"/></linearGradient>
+ <linearGradient id="ring" x1="14" y1="70" x2="76" y2="22" gradientUnits="userSpaceOnUse"><stop stop-color="#a756ff"/><stop offset=".56" stop-color="#c585ff"/><stop offset="1" stop-color="#702bf7"/></linearGradient>
+ <linearGradient id="zone-cyan" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#dcfdff"/><stop offset=".52" stop-color="#20e6ff"/><stop offset="1" stop-color="#087aff"/></linearGradient>
+ <linearGradient id="zone-purple" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f5deff"/><stop offset=".52" stop-color="#ba64ff"/><stop offset="1" stop-color="#7627ff"/></linearGradient>
+ <radialGradient id="core"><stop stop-color="#e4fcff"/><stop offset=".36" stop-color="#21dfff"/><stop offset=".67" stop-color="#0c82ef" stop-opacity=".7"/><stop offset="1" stop-color="#0c82ef" stop-opacity="0"/></radialGradient>
+ <clipPath id="grid"><circle cx="48" cy="48" r="33"/></clipPath>
+</defs>
+<ellipse cx="48" cy="49" rx="43" ry="13" transform="rotate(-35 48 49)" stroke="#7627ff" stroke-width="1.7" opacity=".46"/>
+<circle cx="48" cy="48" r="33" fill="url(#sphere)" stroke="url(#rim)" stroke-width="1.6"/>
+<g clip-path="url(#grid)" stroke="#21dfff" stroke-width=".9" opacity=".33">
+ <ellipse cx="48" cy="48" rx="16" ry="32"/>
+ <path d="M48 15v66M15 48h66M21 31q27 12 54 0M21 65q27-12 54 0"/>
+</g>
+<path d="M13 48c-6 10-7 19-2 24 8 8 32 3 53-13 22-15 33-34 26-42-4-5-12-5-22-2" stroke="#0b1026" stroke-width="4" stroke-linecap="round"/>
+<path d="M13 48c-6 10-7 19-2 24 8 8 32 3 53-13 22-15 33-34 26-42-4-5-12-5-22-2" stroke="url(#ring)" stroke-width="2" stroke-linecap="round"/>
+<path d="m29 28 19 20 23-14M48 48l-7 23" stroke="#21dfff" stroke-width="1.5" opacity=".8"/>
+<circle cx="48" cy="48" r="10" fill="url(#core)"/><circle cx="48" cy="48" r="2" fill="#e4fcff"/>
+<g stroke-width="1.25" stroke-linejoin="round">
+ <path d="m29 21 6 7-6 7-6-7z" fill="url(#zone-cyan)" stroke="#b9faff"/>
+ <path d="m71 27 6 7-6 7-6-7z" fill="url(#zone-purple)" stroke="#ebc1ff"/>
+ <path d="m41 65 5 6-5 6-5-6z" fill="url(#zone-cyan)" stroke="#b9faff"/>
+</g>
+<path d="m29 23 1 4 4 1-4 1-1 4-1-4-4-1 4-1zm42 6 1 4 4 1-4 1-1 4-1-4-4-1 4-1z" fill="#e9f9ff" opacity=".72"/>
+</svg>

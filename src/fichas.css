@@ -1,0 +1,85 @@
+/* Fichas técnicas: conteúdo legível sobre vidro escuro, com ícone por categoria. */
+#detail.tech-detail{
+ --tech-tone:#a2ddff;--edge:#88b8d279;
+ width:min(540px,calc(100% - 26px));max-height:min(88dvh,660px);
+ border:1px solid var(--edge);border-radius:23px;margin:auto;padding:0;overflow:auto;
+ color:#edf7ff;background:#0e2232;
+ box-shadow:0 25px 95px #030913cf,inset 0 1px #e7f8ff3d;
+ overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#79aabd99 transparent;
+}
+#detail.tech-detail::backdrop{background:#030c17a6;backdrop-filter:blur(8px) saturate(.82)}
+@supports(backdrop-filter:blur(10px)){
+ #detail.tech-detail{
+  background:radial-gradient(ellipse 78% 66% at 2% -6%,color-mix(in srgb,var(--tech-tone) 24%,transparent),transparent 79%),linear-gradient(149deg,#152d40f2,#0a1b2bef 64%);
+  backdrop-filter:blur(15px) saturate(1.13);
+ }
+}
+#detail .tech-detail-inner{display:grid;gap:16px;padding:clamp(19px,4.1vw,33px);position:relative}
+#detail .tech-detail-head{display:grid;grid-template-columns:70px minmax(0,1fr);align-items:center;gap:14px;padding-right:30px}
+#detail .dialog-symbol{
+ width:70px;height:70px;margin:0;border-radius:19px;position:relative;isolation:isolate;
+ color:var(--tech-tone);border:1px solid color-mix(in srgb,var(--tech-tone) 65%,transparent);
+ background:radial-gradient(ellipse at 26% 0%,color-mix(in srgb,var(--tech-tone) 27%,#162e40),#112334 65%);
+ box-shadow:inset 0 1px #eafaff60,inset 0 -1px #9acadb33,0 8px 22px #0309116f;
+}
+#detail .dialog-symbol::after{
+ content:"";position:absolute;inset:5px;border:1px solid color-mix(in srgb,var(--tech-tone) 24%,transparent);
+ border-radius:14px;z-index:-1;
+}
+#detail .dialog-symbol svg{width:36px;height:36px;stroke:currentColor;filter:drop-shadow(0 2px 7px color-mix(in srgb,var(--tech-tone) 40%,transparent))}
+#detail .index{display:block;color:var(--tech-tone);text-transform:uppercase;font:650 .61rem/1.25 var(--mono);letter-spacing:.105em}
+#detail h2{margin:5px 0 6px;font-size:clamp(1.37rem,5.6vw,2.2rem);line-height:1.08;letter-spacing:-.034em;overflow-wrap:anywhere}
+#detail .tech-kind{display:inline-flex;color:#d3ecf6;background:#213d4f;border:1px solid #6f9db34d;border-radius:99px;padding:3px 8px;font:600 .65rem/1.2 system-ui,sans-serif}
+#detail #detail-text{font-size:.95rem;line-height:1.55;color:#e1f0f8}
+#detail .tech-proof{
+ padding:12px 14px;border-radius:12px;border:1px solid #78a8bd46;
+ border-left:2px solid var(--tech-tone);background:#071725b0;
+}
+#detail .tech-proof h3{margin:0 0 4px;font:700 .66rem/1.3 var(--mono);color:var(--tech-tone);text-transform:uppercase;letter-spacing:.085em}
+#detail .tech-proof p{font-size:.84rem;line-height:1.53;color:#cbdfea}
+#detail .tags{display:flex;flex-wrap:wrap;gap:5px;margin:0}
+#detail .tags span{padding:5px 8px;color:#d8eaf5;border-radius:7px;border:1px solid #759bb448;background:#162b3e;font:550 .67rem/1.25 var(--mono)}
+#detail .tech-actions{display:flex;align-items:center;gap:9px;margin:0}
+#detail .tech-actions .btn{
+ position:relative;display:inline-flex;align-items:center;justify-content:center;
+ min-height:43px;padding:0 13px;border-radius:11px;--metal-inner-radius:9px;
+ font:700 .76rem/1.2 system-ui,sans-serif;white-space:normal;
+}
+#detail-link svg{width:13px;height:13px;margin-left:6px;flex:none;color:#c2ebfa}
+#detail .tech-actions .btn[hidden]{display:none}
+#detail .tech-actions .metal-surface{color:#eaf8ff;background:#17374f;border-color:#99bbd37d}
+#detail .tech-actions .secondary{color:#d5e9f4;background:#122637;border:1px solid #5f8da96e}
+#detail .close{
+ display:grid;place-items:center;width:37px;height:37px;padding:0;
+ top:13px;right:13px;border:1px solid #93bdd075;border-radius:11px;
+ background:#0c1e2dcc;color:#e5f6ff;cursor:pointer;
+}
+#detail .close:hover,#detail .tech-actions .secondary:hover{background:#22475e}
+#detail :is(.btn,.close):focus-visible{outline:2px solid #b3edff;outline-offset:2px}
+@media(max-width:520px){
+ #detail .tech-detail-inner{gap:12px;padding:16px}
+ #detail .tech-detail-head{grid-template-columns:54px minmax(0,1fr);gap:10px}
+ #detail .dialog-symbol{width:54px;height:54px;border-radius:15px}
+ #detail .dialog-symbol::after{border-radius:10px}
+ #detail .dialog-symbol svg{width:28px;height:28px}
+ #detail .close{width:34px;height:34px;right:9px;top:9px}
+}
+@media(prefers-reduced-transparency:reduce),(forced-colors:active){
+ #detail.tech-detail{background:#0e2232;backdrop-filter:none}
+ #detail.tech-detail::backdrop{backdrop-filter:none}
+}
+@media(forced-colors:active){
+ #detail.tech-detail{border:1px solid CanvasText;color:CanvasText;background:Canvas}
+ #detail :is(.tech-proof,.dialog-symbol,.tech-kind,.tags span,.btn,.close){border-color:CanvasText;color:CanvasText}
+ #detail :is(.dialog-symbol svg,.tech-proof h3,.tech-proof p,.index,#detail-text){color:CanvasText}
+}
+
+/* Marcas vetoriais só no ícone da ficha; proporções ópticas independentes. */
+#detail .dialog-symbol .detail-brand-symbol{display:block;width:45px;height:45px;object-fit:contain;max-width:none}
+#detail .dialog-symbol .detail-brand-symbol[data-brand=kali]{width:49px;height:43px}
+#detail .dialog-symbol .detail-brand-symbol[data-brand=android]{width:44px;height:40px}
+@media(max-width:520px){
+ #detail .dialog-symbol .detail-brand-symbol{width:35px;height:35px}
+ #detail .dialog-symbol .detail-brand-symbol[data-brand=kali]{width:40px;height:34px}
+ #detail .dialog-symbol .detail-brand-symbol[data-brand=android]{width:35px;height:32px}
+}

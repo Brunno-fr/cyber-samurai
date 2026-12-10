@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" fill="none">
+ <defs>
+  <linearGradient id="edge" x1="15" y1="10" x2="86" y2="88" gradientUnits="userSpaceOnUse"><stop stop-color="#f3fbff"/><stop offset=".46" stop-color="#a8c0d1"/><stop offset="1" stop-color="#4b657f"/></linearGradient>
+  <radialGradient id="shell" cx="39%" cy="31%" r="75%"><stop stop-color="#152637"/><stop offset="1" stop-color="#0b1725"/></radialGradient>
+  <radialGradient id="core"><stop stop-color="#f3fbff"/><stop offset=".55" stop-color="#edf6ff"/><stop offset="1" stop-color="#4b657f"/></radialGradient>
+  <radialGradient id="halo"><stop stop-color="#edf6ff" stop-opacity=".48"/><stop offset="1" stop-color="#edf6ff" stop-opacity="0"/></radialGradient>
+ </defs>
+ <circle cx="48" cy="48" r="35" fill="url(#shell)" stroke="url(#edge)" stroke-width="2"/>
+ <circle cx="48" cy="48" r="31.2" stroke="#a8c0d1" opacity=".23" stroke-width="1"/>
+ <path d="M15 48h66M20 29c15 8 41 8 56 0M20 67c15-8 41-8 56 0M48 13c-12 10-18 22-18 35s6 25 18 35m0-70c12 10 18 22 18 35s-6 25-18 35" stroke="#a8c0d1" opacity=".24" stroke-width="1.2"/>
+ <path d="M11 59c-11-8 2-26 21-42C49 3 71 4 82 15c8 8 7 19 1 29m2-8c12 6 5 23-12 36C54 88 30 91 17 81c-9-7-10-17-4-26" stroke="url(#edge)" stroke-opacity=".79" stroke-width="1.5" stroke-linecap="round"/>
+ <path d="M28 28 48 48 75 39M48 48l-5 26M28 28l47 11-32 35z" stroke="#0b1725" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M28 28 48 48 75 39M48 48l-5 26" stroke="#edf6ff" stroke-width="2.1" stroke-linecap="round"/>
+ <path d="m28 28 47 11-32 35z" stroke="#a8c0d1" opacity=".53" stroke-width="1.25"/>
+ <circle cx="48" cy="48" r="14" fill="url(#halo)"/>
+ <g fill="#0b1725" stroke="url(#edge)" stroke-width="2.5"><circle cx="28" cy="28" r="4.8"/><circle cx="75" cy="39" r="4.8"/><circle cx="43" cy="74" r="4.8"/></g>
+ <g fill="#edf6ff"><circle cx="28" cy="28" r="1.9"/><circle cx="75" cy="39" r="1.9"/><circle cx="43" cy="74" r="1.9"/></g>
+ <path d="m48 39 7.8 4.5v9L48 57l-7.8-4.5v-9z" fill="url(#core)" stroke="#f3fbff" stroke-width="1.3"/>
+ <circle cx="48" cy="48" r="2.15" fill="#0b1725"/>
+ </svg>

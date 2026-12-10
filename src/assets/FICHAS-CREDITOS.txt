@@ -1,0 +1,8 @@
+Ícones nas fichas, usados apenas para identificar cada tecnologia:
+• Python — símbolo da Python Software Foundation fornecido em https://www.python.org/community/logos/
+• Kali Linux — vetor da coleção Simple Icons: https://github.com/simple-icons/simple-icons/blob/develop/icons/kalilinux.svg ; marca de sua titular.
+• Android — o robô do Android é reproduzido ou modificado com base no trabalho criado e compartilhado pelo Google e é usado de acordo com os termos da Licença de Atribuição 3.0 do Creative Commons (https://creativecommons.org/licenses/by/3.0/).
+
+• C, Linux, Java, PHP, SQLite, Flask, GitHub, JavaScript, HTML5 e CSS3: vetores Devicon v2.17.0 (licença MIT em devicon-LICENSE.txt). C recebeu moldura própria; Java, Flask e GitHub receberam ajustes de cor para o fundo escuro. Logos identificam suas respectivas tecnologias; todas as marcas pertencem a seus titulares.
+  Fonte: https://github.com/devicons/devicon/tree/v2.17.0
+• SQL, Engenharia de IA, Cibersegurança, e perfil: pictogramas vetoriais criados para estas fichas.

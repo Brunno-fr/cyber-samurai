@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none">
+<defs>
+<linearGradient id="metal" x1="22" y1="12" x2="75" y2="82" gradientUnits="userSpaceOnUse"><stop stop-color="#f3fdff"/><stop offset=".38" stop-color="#a5dce9"/><stop offset="1" stop-color="#477ea6"/></linearGradient>
+<linearGradient id="pane" x1="36" y1="26" x2="63" y2="69" gradientUnits="userSpaceOnUse"><stop stop-color="#254e68"/><stop offset="1" stop-color="#102335"/></linearGradient>
+</defs>
+<circle cx="48" cy="48" r="40" stroke="#82c7e7" stroke-opacity=".28" stroke-width="1" stroke-dasharray="1 4"/>
+<path d="M32 14 22 21m52 0 8 9m-7 45-10 7m-44-5-8-11" stroke="#a8d9eb" opacity=".47" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M23 33h12l6 6m14 0 6-6h12M23 63h12l6-6m14 0 6 6h12" stroke="#0a1727" stroke-width="5" stroke-linejoin="round"/>
+<path d="M23 33h12l6 6m14 0 6-6h12M23 63h12l6-6m14 0 6 6h12" stroke="url(#metal)" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M48 27 66 37v22L48 69 30 59V37z" fill="#091724" stroke="#081726" stroke-width="5"/>
+<path d="M48 27 66 37v22L48 69 30 59V37z" fill="url(#pane)" stroke="url(#metal)" stroke-width="2.4"/>
+<path d="M48 32 61 40v16l-13 8-13-8V40z" stroke="#81d8fa" stroke-opacity=".34"/>
+<path d="M40 45h16m-12-4-4 4 4 4m12 3H40m12-4 4 4-4 4" stroke="#c3f8ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#122b3e" stroke="url(#metal)" stroke-width="2"><rect x="11" y="27" width="13" height="12" rx="3"/><rect x="72" y="27" width="13" height="12" rx="3"/><rect x="11" y="57" width="13" height="12" rx="3"/><rect x="72" y="57" width="13" height="12" rx="3"/></g>
+<path d="M15 33h4m58 0h4M15 63h4m58 0h4" stroke="#a4efff" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="48" cy="77" r="2" fill="#a4efff"/><circle cx="48" cy="19" r="2" fill="#a4efff"/>
+</svg>

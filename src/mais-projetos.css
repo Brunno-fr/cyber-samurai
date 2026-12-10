@@ -1,0 +1,125 @@
+/* Atalhos compactos: o vidro aparece no rótulo, não atrás do símbolo. */
+.walk .project-archive{margin-block:15px 0}
+.walk .project-archive .archive-trigger{
+ position:relative;display:grid;place-items:center;width:58px;height:54px;margin-inline:auto;
+ padding:4px;border:0;border-radius:14px;list-style:none;cursor:pointer;background:none;
+}
+.archive-trigger::-webkit-details-marker{display:none}
+.archive-folder-glyph,.archive-git-glyph{
+ display:block;filter:drop-shadow(0 3px 7px #020a12) drop-shadow(0 0 7px #81c3e837);
+ transition:filter .2s,transform .2s;
+}
+.archive-folder-front{transform-origin:50% 85%;transition:transform .2s}
+.project-archive[open] .archive-folder-front{transform:skewX(-7deg) translateY(1px)}
+.archive-trigger:is(:hover,:focus-visible) .archive-folder-glyph,
+.archive-repos .project-orbit:is(:hover,:focus-visible) .archive-git-glyph{
+ transform:translateY(-2px);filter:drop-shadow(0 4px 8px #020a12) drop-shadow(0 0 10px #a2dfff88);
+}
+.walk .trail-section .archive-folder-label[data-trail-glass]{
+ display:none;position:absolute;z-index:8;left:50%;bottom:calc(100% - 1px);transform:translateX(-50%);
+ width:max-content;padding:7px 12px;text-align:center;font:650 .8rem/1.35 system-ui,sans-serif;
+ pointer-events:auto;text-shadow:none;
+}
+.walk .trail-section .archive-trigger:not([data-tip-muted]):focus-visible .archive-folder-label{display:block}
+@media(hover:hover) and (pointer:fine){
+ .walk .trail-section .archive-trigger:not([data-tip-muted]):hover .archive-folder-label{display:block}
+}
+.archive-inner{display:grid;gap:11px;margin-top:12px}
+.archive-stage{display:inline-flex;align-items:center;gap:5px;max-width:100%;border-radius:999px;padding:2px 7px;margin-top:3px;font:650 .63rem/1.25 system-ui,sans-serif;color:#c9e3f1;background:#254455;border:1px solid #8ebdd04a}
+.archive-stage:before{content:"";width:5px;height:5px;flex:none;border-radius:50%;background:currentColor}
+.archive-stage[data-stage=building]{background:#433829;color:#ffe0af;border-color:#eac17970}
+.archive-stage[data-stage=prep]{background:#293b55;color:#d5e3ff;border-color:#9cb8eb61}
+.archive-stage[data-stage=demo]{background:#213e39;color:#c7f4e1;border-color:#a0d9bf6a}
+.archive-divider{margin:3px 0 0;padding-top:8px;border-top:1px solid #91b4c852;font:700 .73rem/1.4 var(--mono);color:#c7e4f3;letter-spacing:.09em;text-transform:uppercase}
+@media(forced-colors:active){
+ .archive-stage,.walk .project-archive .archive-trigger{border-color:CanvasText;background:Canvas;color:CanvasText}
+}
+
+/* As logos flutuam sobre o cenário; só o balão recebe a superfície de vidro. */
+.walk .project-feature-label{
+ margin:0;text-align:center;color:#d3edfa;font:700 .7rem/1.4 var(--mono);
+ letter-spacing:.14em;text-transform:uppercase;text-shadow:0 2px 9px #020810;
+}
+.walk .project-orbits{
+ position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+ align-items:center;gap:5px;padding:5px 0;pointer-events:auto;
+}
+.walk .project-orbits.project-secondary{grid-template-columns:repeat(4,minmax(0,1fr))}
+.project-node{display:grid;justify-items:center;align-items:center;min-width:0;--orbit-delay:0s}
+.project-node:nth-child(2){--orbit-delay:-1.8s}
+.project-node:nth-child(3){--orbit-delay:-3.6s}
+.project-node:nth-child(4){--orbit-delay:-.8s}
+.project-orbit{
+ width:min(100%,110px);height:clamp(70px,12vw,110px);padding:7px;display:grid;place-items:center;
+ border:0;border-radius:16px;background:none;box-shadow:none;cursor:pointer;
+}
+.project-secondary .project-orbit{height:clamp(62px,10vw,88px);width:min(100%,88px)}
+.project-orbit:focus-visible,.project-action:focus-visible{outline:2px solid #c3efff;outline-offset:3px}
+.project-glyph{
+ width:min(100%,88px);height:auto;max-height:100%;aspect-ratio:1;object-fit:contain;display:block;
+ filter:drop-shadow(0 3px 8px #020a12) drop-shadow(0 0 10px #67bbf242);
+ animation:project-drift 5.6s ease-in-out var(--orbit-delay) infinite;
+ transition:filter .2s;
+}
+.project-orbit:is(:hover,:focus-visible) .project-glyph,.project-node[data-open] .project-glyph{
+ animation-play-state:paused;filter:drop-shadow(0 3px 7px #020a12) drop-shadow(0 0 13px #90deffa0);
+}
+@keyframes project-drift{0%,100%{transform:translateY(2px)}50%{transform:translateY(-4px)}}
+.walk .trail-section .project-balloon[data-trail-glass]{
+ display:none;position:absolute;z-index:8;box-sizing:border-box;
+ left:var(--balloon-left,0px);top:calc(100% - 5px);width:min(250px,100%);padding:12px 14px;
+ text-align:left;pointer-events:auto;text-shadow:none;
+}
+.walk .trail-section .project-balloon[data-trail-glass]::after{pointer-events:none}
+.walk .trail-section .project-node[data-open] .project-balloon{display:block}
+.project-balloon .project-category,.project-balloon .project-hint{
+ display:block;color:#bbdff0;font:650 .63rem/1.4 var(--mono);letter-spacing:.05em
+}
+.project-balloon>strong{display:block;font-size:1rem;line-height:1.25;margin-top:2px}
+.walk .trail-section .project-balloon p{margin:6px 0;font-size:.8rem;line-height:1.45}
+.project-balloon .project-action{
+ display:inline-flex;align-items:center;min-height:44px;color:#d8f5ff;text-decoration:underline;
+ text-underline-offset:4px;font-weight:650;font-size:.8rem;
+}
+.walk .project-node .project-touch{display:none}
+@media(hover:none),(pointer:coarse){
+ .walk .project-node .project-desktop{display:none}
+ .walk .project-node .project-touch{display:grid}
+ .walk .project-node .project-action{display:inline-flex}
+}
+@media(prefers-reduced-motion:reduce){.project-glyph{animation:none;transition:none}}
+.walk .project-node.project-hybrid .project-balloon .project-action{display:inline-flex}
+.walk .project-node.project-hybrid .project-balloon .project-hint{display:none}
+@media(hover:none),(pointer:coarse){
+ .walk .project-orbits{margin-bottom:var(--balloon-space,0px)}
+}
+
+.walk .project-orbits.project-studies{
+ grid-template-columns:repeat(2,minmax(0,1fr));width:min(100%,300px);justify-self:center;
+}
+.project-studies .project-orbit{height:clamp(68px,11vw,90px);width:min(100%,96px)}
+.project-studies .project-action{border:0;padding:0;background:transparent;cursor:pointer}
+
+.walk .project-orbits.archive-repos{
+ grid-template-columns:minmax(0,1fr);width:min(100%,270px);justify-self:center;
+}
+.archive-repos .project-orbit{width:58px;height:54px}
+.archive-repos-label>strong{margin-top:0;font-size:.8rem;text-align:center}
+.archive-repos-label .project-action{justify-content:center;width:100%}
+@media(hover:hover) and (pointer:fine){
+ .walk .trail-section .archive-repos .archive-repos-label[data-trail-glass]{top:auto;bottom:calc(100% - 5px)}
+}
+@media(prefers-reduced-motion:reduce){
+ .archive-folder-glyph,.archive-git-glyph,.archive-folder-front{transition:none}
+}
+
+/* Compensação óptica, sem alterar a imagem original ou a área clicável. */
+.project-secondary .project-glyph-spider{scale:1.2;translate:-4% 0}
+.project-secondary .project-glyph-deal{
+ scale:1.29;
+ /* O arquivo oficial é 2:1, com pixels quase invisíveis fora da marca. */
+ clip-path:inset(32% 0 32% 0);
+}
+@media(max-width:360px){
+ .project-secondary .project-glyph-deal{scale:1.21}
+}
